@@ -10,8 +10,9 @@
 ### Progress
 
 *Challenges faced*
-
+1. it didn't install in virtualenv so I had to install it in without making a virtual environment.   
 *Completion date*
+16/09/2016
 
 ***
 
