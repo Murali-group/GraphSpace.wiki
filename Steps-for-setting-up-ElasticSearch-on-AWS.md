@@ -1,0 +1,1 @@
+- Checkout Part II of tutorial on [running elasticsearch on AWS](https://www.elastic.co/blog/running-elasticsearch-on-aws).
