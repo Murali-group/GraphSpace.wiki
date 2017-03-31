@@ -27,3 +27,8 @@
    sudo vim /etc/elasticsearch/elasticsearch.yml
    ```
    Change `node.name` and `cluster.name`.
+
+5. Start
+   ```
+   sudo service elasticsearch start
+   ```
