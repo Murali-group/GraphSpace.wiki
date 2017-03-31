@@ -1,1 +1,2 @@
-- Checkout Part II of tutorial on [running elasticsearch on AWS](https://www.elastic.co/blog/running-elasticsearch-on-aws).
+- Checkout Part II of tutorial on [running elasticsearch on AWS](https://www.elastic.co/blog/running-elasticsearch-on-aws). (If you are using Amazon Linux Instance)
+- Checkout [How To Install and Configure Elasticsearch on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-14-04) to learn how to install elasticsearch on ubuntu instances.
