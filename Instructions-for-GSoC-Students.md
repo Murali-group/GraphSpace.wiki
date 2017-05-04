@@ -6,7 +6,7 @@ Here is the list of things to take care of during the bonding period.
 
 ### Start using GraphSpace
 
-Create an account on GraphSpace and start using it. 
+Create an account on GraphSpace and start using it. You can refer to [GraphSpace Manual](http://manual.graphspace.org/en/latest/) to learn how to use GraphSpace.
 
 ### Setup the editor
 
