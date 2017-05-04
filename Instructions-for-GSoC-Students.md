@@ -35,6 +35,11 @@ We would like all of you to maintain a wiki page for your project. This page sho
 3. Milestone Progress Report
 4. Blogs/Tutorials - As discussed during the proposal phase, we want all of you to write a blog or tutorial after each milestone(2 week period). The aim of the blog/tutorial is to create useful learning material for future contributors of GraphSpace. 
 
+We have created placeholder wiki pages for each of projects. To start with, go ahead and add your project proposal details to these pages.
+
+- [Implementation of a Python Library for GraphSpace RESTful APIs](gsoc-python-library)
+- [Notification system for GraphSpace](gsoc-notifications)
+- [Cytoscape app for GraphSpace (CyGraphSpace)](gsoc-cygraphspace)
 
 
 
