@@ -22,5 +22,9 @@ Once you have gone through the guidelines, I would like all of you to fix or enh
 
 The aim of this exercise is to ensure that all of you have GraphSpace installed locally and understand how to contribute to GraphSpace. 
 
+### Start Interacting
+
+Since GraphSpace is budding open source project, we like to log all of our technical conversations as GitHub issues. For example, if you have a technical question, you should create an issue with the **question** label.
+
 
 
