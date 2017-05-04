@@ -1,3 +1,6 @@
 1. [Home](.)
 2. [Google Summer of Code](gsoc)
     1. [2017](2017-gsoc-projects)
+        - [Implementation of a Python Library for GraphSpace RESTful APIs](gsoc-python-library)
+        - [Notification system for GraphSpace](gsoc-notifications)
+        - [Cytoscape app for GraphSpace (CyGraphSpace)](gsoc-cygraphspace)
