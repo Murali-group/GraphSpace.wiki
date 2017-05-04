@@ -26,5 +26,15 @@ The aim of this exercise is to ensure that all of you have GraphSpace installed 
 
 Since GraphSpace is budding open source project, we like to log all of our technical conversations as GitHub issues. For example, if you have a technical question, you should create an issue with the **question** label.
 
+### Start maintaining your project's wiki page.
+
+We would like all of you to maintain a wiki page for your project. This page should contain the following details related to your project. 
+
+1. Project description
+2. Implementation details
+3. Milestone Progress Report
+4. Blogs/Tutorials - As discussed during the proposal phase, we want all of you to write a blog or tutorial after each milestone(2 week period). The aim of the blog/tutorial is to create useful learning material for future contributors of GraphSpace. 
+
+
 
 
