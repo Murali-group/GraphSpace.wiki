@@ -28,7 +28,9 @@ The aim of this exercise is to ensure that all of you have GraphSpace installed 
 
 ### 5. Start Interacting
 
-Since GraphSpace is budding open source project, we like to log all of our technical conversations as GitHub issues. For example, if you have a technical question, you should create an issue with the **question** label.
+Since GraphSpace is budding open source project, we like to log all of our technical conversations as GitHub issues. Therefore, if you have a technical question, you should create an issue with the **question** label. 
+
+All non-technical messages should be communicated via email. Make sure you CC the secondary mentors as well. 
 
 ### 6. Start maintaining your project's wiki page.
 
