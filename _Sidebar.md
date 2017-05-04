@@ -4,5 +4,5 @@
         - [Python Client](gsoc-python-library)
         - [Notification system](gsoc-notifications)
         - [CyGraphSpace](gsoc-cygraphspace)
-    2. [Instructions for GSoC Students](Instructions for GSoC Students)
-    3. [Instructions for GSoC Mentors](Instructions for GSoC Mentors)
+    2. [Instructions for GSoC Students](Instructions-for-GSoC-Students)
+    3. [Instructions for GSoC Mentors](Instructions-for-GSoC-Mentors)
