@@ -48,4 +48,9 @@ We have created placeholder wiki pages for each of projects. To start with, go a
 - [Cytoscape app for GraphSpace (CyGraphSpace)](gsoc-cygraphspace)
 
 
+### 7. NRNB GSoC Student-Mentor Agreement 
+
+Coordinate with your mentor to fill-in, sign and return the NRNB GSoC Student-Mentor Agreement by May 30th. You must have received an email from Alexander Pico about this.
+
+
 
