@@ -2,7 +2,7 @@
 2. [Google Summer of Code (GSoC)](gsoc)
     1. [2017](2017-gsoc-projects)
         - [Python Client](gsoc-python-library)
-        - [Notification system](gsoc-notifications)
+        - [Notification system](https://github.com/Murali-group/GraphSpace/wiki/Notification-system-for-GraphSpace)
         - [CyGraphSpace](gsoc-cygraphspace)
     2. [Instructions for GSoC Students](Instructions-for-GSoC-Students)
     3. [Instructions for GSoC Mentors](Instructions-for-GSoC-Mentors)
