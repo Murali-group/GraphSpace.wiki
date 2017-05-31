@@ -21,3 +21,5 @@ The overall goal of the project is to create a Cytoscape app (CyGraphSpace) for 
 5. User Interface of the CyGraphSpace app
 <br>
 6. Automatic syncing of graphs between Cytoscape and GraphSpace [optional]
+
+Project Presentation: https://goo.gl/sQBvs9
