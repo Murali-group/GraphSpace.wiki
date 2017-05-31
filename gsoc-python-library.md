@@ -29,6 +29,50 @@ The usefulness of the GraphSpace RESTful APIs mainly depends upon the fact that 
 ### Part 4: Generate test suite for testing RESTful APIs documented in RAML
 After we are done documenting the REST APIs in RAML, we will start writing tests for the resources of API using Ra Python library. Ra is a test suite generator and helper library for testing APIs described in RAML. It provides default automatic testing of resources defined in the RAML to validate responses.We will use Ra along with pytest for generating the test suite.
 
-Throughout the summer I will keep in constant touch with my mentors through weekly Google Hangouts, informing them about the progress I make, while being constantly reviewed by them and discussing on challenges and obstacles I come across. I will be writing up a blog post about my progress every week.
+## Timeline
+#### 4 April - 3 May: (Post Proposal Submission Period)
+* Work on some issues and submit patches in GraphSpace repository.
+* Research more about implementing Python clients for REST APIs, unit testing, documentation using Sphinx and RAML tools for generating docs and test suite.
+#### 4 May - 29 May: (Community Bonding Period)
+* Read through the existing documentation of the GraphSpace RESTful APIs.
+* Execute all GraphSpace RESTful APIs to understand how they work.
+* Discuss the flow of action for the project and finalize a work plan with the mentors and other developers.
+* Write up a tutorial on how to use GraphSpace RESTful APIs. [\[Blog\]](https://summerofcode17.wordpress.com/2017/05/30/using-the-graphspace-restful-api/)
+#### 30 May - 12 June: 2 weeks (Building core modules)
+* Write code for the core modules of the Python package, i.e., client initialization, making request.
+* Implement some basic graph API methods.
+* Simultaneously write tests for the written code.
+* Write up a tutorial on how to implement a sample Python client for RESTful APIs.
+#### 13 June - 25 June: ~ 2 weeks (Implementing API methods)
+* Implement API methods related to groups.
+* Simultaneously write tests.
+* 26 June - 30 June: (Phase 1 Evaluation)
+* Cleaning up the code and removing bugs (if any).
+* Preparing and submitting for Phase 1 evaluation.
+#### 1 July - 14 July: 2 weeks (Complete Implementing API methods)
+* Implement the API methods related to layout and tags.
+* Simultaneously write tests.
+* Write up a blog post about my progress in the project.
+#### 15 July - 23 July: ~ 1 week (Start Documenting)
+* Read through the documentation of Sphinx to familiarize myself with it.
+* Start writing documentation for the package.
+#### 24 July - 28 July: (Phase 2 Evaluation)
+* Code refactoring and fixing bugs(if required).
+* Preparing and submitting for Phase 2 evaluation.
+#### 29 July - 4 August: 1 week (Complete Documentation & Upload Package to PyPI)
+* Complete the usage documentation.
+* Configure the package and upload to PyPI.
+* Write up a tutorial on how to setup and upload package to PyPI.
+#### 5 August - 24 August: 3 weeks (Document the GraphSpace RESTful APIs)
+* Design GraphSpace API specs using RAML.
+* Generate HTML documentation from RAML file.
+* Reread the documentation of Ra and generate test suite using it.
+* Write up a tutorial on how to design sample API methods using RAML, document and test them.
+#### 25 August - 29 August: (Final Submission)
+* Complete any incomplete work.
+* Refine the documentation.
+* Wrap up the work done throughout summer.
+* Make final submission.
+
 
 
