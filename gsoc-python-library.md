@@ -42,7 +42,7 @@ After we are done documenting the REST APIs in RAML, we will start writing tests
 * Write code for the core modules of the Python package, i.e., client initialization, making request.
 * Implement some basic graph API methods.
 * Simultaneously write tests for the written code.
-* Write up a tutorial on how to implement a sample Python client for RESTful APIs.
+* Write up a tutorial on how to implement a sample Python client for RESTful APIs. [\[Blog\]](https://summerofcode17.wordpress.com/2017/06/07/implementing-a-python-client-for-restful-apis/)
 #### 13 June - 25 June: ~ 2 weeks (Implementing API methods)
 * Implement API methods related to groups.
 * Simultaneously write tests.
