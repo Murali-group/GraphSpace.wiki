@@ -23,7 +23,7 @@ To this end, I will be posting updates on my GSoC blog regarding the process and
 * 1st week -­ 2nd week 
   * Research best practises and packages to implement notification system in Django.
   * Study documentation and tutorials for Apache Kafka.
-  * Setup Apache Kafka and connect to Django.
+  * [Setup Apache Kafka and connect to Django.](https://github.com/Murali-group/GraphSpace/wiki/Setup-GraphSpace-with-Notification-on-AWS-EC2-instance)
   * Write documentation for setting up and connecting Apache Kafka to Django
 * 3rd week - 4th week
   * Implement method for owner notification in consumer to read messages from queue and store messages to database.
