@@ -1,0 +1,1 @@
+![Figure](https://github.com/melvin15may/GraphSpace/blob/master/static/images/Architecture.png)
