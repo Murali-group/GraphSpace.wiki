@@ -42,7 +42,6 @@ _Note: An error on starting Redis server is [MISCONF](https://stackoverflow.com/
 
    echo "Starting $NAME as `whoami`"
 
-
    # Activate the virtual environment
    cd $DJANGODIR
    source ../bin/activate
