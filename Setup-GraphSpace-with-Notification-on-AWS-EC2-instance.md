@@ -17,13 +17,6 @@ sudo make install
 ```
 _[More info](https://github.com/confluentinc/confluent-kafka-python/issues/45)_
 
-### Setup Redis
-
-1. Follow the steps given [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-redis-on-ubuntu-16-04) to install Redis.
-2. Install celery redis adapter: `pip install celery[redis]`
-
-_Note: An error on starting Redis server is [MISCONF](https://stackoverflow.com/questions/19581059/misconf-redis-is-configured-to-save-rdb-snapshots) error. Solution [here](https://stackoverflow.com/a/19673424)._
-
 ### Setup Supervisor: A Process Control System
 
 [Supervisor](http://supervisord.org/) is a client/server system that allows its users to monitor and control a number of processes on UNIX-like operating systems. 
@@ -68,26 +61,13 @@ _Note: An error on starting Redis server is [MISCONF](https://stackoverflow.com/
    environment=LANG=en_US.UTF-8,LC_ALL=en_US.UTF-8
    priority=4
    
-   [program:graphspace-celery]
-   command=celery -A graphspace worker -l info
-   directory=/home/ubuntu/GraphSpace
-   user=ubuntu
-   numprocs=1
-   stdout_logfile=/home/ubuntu/GraphSpace/logs/celery-worker.log
-   stderr_logfile=/home/ubuntu/GraphSpace/logs/celery-worker.log
-   autostart=true
-   autorestart=true
-   startsecs=10
    ```
-4. Create `/logs/celery-worker.log` in the GraphSpace directory
-5. Update settings and run supervisord:
+4. Update settings and run supervisord:
    ```
    sudo supervisorctl reread
    sudo supervisorctl update
    sudo supervisorctl restart all
    ```
-
-_[More info](http://michal.karzynski.pl/blog/2014/05/18/setting-up-an-asynchronous-task-queue-for-django-using-celery-redis/)_ 
 
 ### Setup Nginx
 
