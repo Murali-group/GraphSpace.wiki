@@ -40,7 +40,7 @@ To this end, I will be posting updates on my GSoC blog regarding the process and
     * When a user updates a layout.
     * When a user updates a group.
   * Test the creation and consumption of messages in queue.
-  * Document methods calls and execution flow of code for owner notifications. 
+  * [Document methods calls and execution flow of code for owner notifications.](https://github.com/Murali-group/GraphSpace/wiki/Owner-Notification-workflow) 
 * Phase 1 evaluation
 * 5th week - 7th week
   * Implement methods for group and watching notifications in consumer to read messages from queue and store messages to database.
