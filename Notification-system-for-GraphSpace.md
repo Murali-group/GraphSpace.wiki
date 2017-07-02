@@ -55,7 +55,7 @@ To this end, I will be posting updates on my GSoC blog regarding the process and
     * When a graph is updated.
     * When a layout is updated.	
   * Test these methods.
-  * Document methods calls and execution flow of code for group and watching notifications. 
+  * Document methods calls and execution flow of code for [group](https://github.com/Murali-group/GraphSpace/wiki/Group-Notification-workflow) and watching notifications. 
 * 8th week
   * Create notification icon/button and webpage to display notification with mark as read and browsing functionality.
   * Test webpage and all corresponding APIs.
