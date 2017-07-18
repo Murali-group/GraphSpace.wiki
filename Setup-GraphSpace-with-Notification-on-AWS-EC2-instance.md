@@ -6,61 +6,29 @@ This page gives the step-by-step guide to installing all the tools required to r
 
 _Note: If the main memory space is not sufficient, the JVM will throw an insufficient memory error. To solve this, follow the step given [here](https://stackoverflow.com/questions/34966739/kafka-failed-to-map-1073741824-bytes-for-committing-reserved-memory)._
 
-### Install librdkafka
-Confluent-kafka runs as a wrapper around this C library. To install, follow these steps:
-```
-curl -L https://github.com/edenhill/librdkafka/archive/v0.9.5-RC1.tar.gz | tar xzf -
-cd librdkafka-0.9.5-RC1/
-./configure --prefix=/usr
-make -j
-sudo make install
-```
-_[More info](https://github.com/confluentinc/confluent-kafka-python/issues/45)_
-
 ### Setup Supervisor: A Process Control System
 
 [Supervisor](http://supervisord.org/) is a client/server system that allows its users to monitor and control a number of processes on UNIX-like operating systems. 
 1. Install Supervisor: `sudo apt install supervisor`
-2. Create a `gunicorn_start` in the GraphSpace directory with the following content:
+2. Update location of graphspace directory (`GRAPHSPACE`) in `runworker` and `daphne` file.
+3. When Supervisor is installed you can give it programs to start and watch by creating configuration files in the `/etc/supervisor/conf.d` directory. For Daphne and workers we’ll create a file named `/etc/supervisor/conf.d/graphspace.conf` with the following content:
 
    ```
-   #!/bin/bash
-
-   NAME="graphspace"                                      # Name of the application
-   DJANGODIR=/home/ubuntu/GraphSpace                      # Django project directory
-   USER=ubuntu                                            # the user to run as
-   NUM_WORKERS=1                                          # how many worker processes should Gunicorn spawn
-   DJANGO_SETTINGS_MODULE=graphspace.settings.local       # which settings file should Django use
-   DJANGO_WSGI_MODULE=graphspace.wsgi                     # WSGI module name
-
-   echo "Starting $NAME as `whoami`"
-
-   # Activate the virtual environment
-   cd $DJANGODIR
-   source ../bin/activate
-   export DJANGO_SETTINGS_MODULE=$DJANGO_SETTINGS_MODULE
-   export PYTHONPATH=$DJANGODIR:$PYTHONPATH
-
-   # Start your Django Unicorn
-   # Programs meant to be run under supervisor should not daemonize themselves (do not use --daemon)
-   exec gunicorn ${DJANGO_WSGI_MODULE}:application \
-   --name $NAME \
-   --workers $NUM_WORKERS \
-   --user=$USER  \
-   --log-level=debug \
-   --log-file=-
-   ```
-3. When Supervisor is installed you can give it programs to start and watch by creating configuration files in the `/etc/supervisor/conf.d` directory. For the GraphSpace app and celery worker we’ll create a file named `/etc/supervisor/conf.d/graphspace.conf` with the following content:
-
-   ```
-   [program:graphspace]
-   command = sh /home/ubuntu/GraphSpace/gunicorn_start                    
-   user = ubuntu                                  
-   stdout_logfile = /home/ubuntu/GraphSpace/logs/gunicorn_supervisor.log   
+   [program:daphne_graphspace]
+   command=sh /home/melvin/Documents/GSoC/GraphSpace/daphne
+   user = www-data
+   stdout_logfile = /home/melvin/Documents/GSoC/GraphSpace/logs/daphne.log   
    redirect_stderr = true                                             
    environment=LANG=en_US.UTF-8,LC_ALL=en_US.UTF-8
-   priority=4
    
+   [program:runworker_daphne_graphspace]
+   command=sh /home/melvin/Documents/GSoC/GraphSpace/runworker
+   process_name=%(process_num)s
+   numprocs = 2
+   user = www-data
+   stdout_logfile = /home/melvin/Documents/GSoC/GraphSpace/logs/runworker.log
+   redirect_stderr = true                                             
+   environment=LANG=en_US.UTF-8,LC_ALL=en_US.UTF-8
    ```
 4. Update settings and run supervisord:
    ```
