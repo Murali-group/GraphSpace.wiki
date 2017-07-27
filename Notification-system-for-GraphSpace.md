@@ -64,7 +64,7 @@ To this end, I will be posting updates on my GSoC blog regarding the process and
 * 9th week
   * Setup sockets to display notification to logged in users in real-time.
   * Test the socket functionality.
-  * Document the working of sockets.
+  * [Document the adding socket functionality to any model](https://github.com/Murali-group/GraphSpace/wiki/Adding-websocket-functionality).
 * 10th week - 11th week
   * Implement method to send groups of notification (if any) in an email to each user. These emails are sent to only those users who have opted for this service.
   * Create email templates for different type of notifications.
