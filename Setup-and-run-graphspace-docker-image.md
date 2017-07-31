@@ -1,5 +1,5 @@
 ### Setup docker
-Follow [this](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/) tutorial to install docker in Ubuntu.
+Follow [this](https://docs.docker.com/compose/install/) tutorial to install docker in Ubuntu.
 
 ### Running Docker
 The reason we have a [docker image](https://hub.docker.com/r/melvin15may/graphspace-test/) is to make it easier for you to run GraphSpace on your local machine. Follow these steps to run the graphspace docker image on your machine:
