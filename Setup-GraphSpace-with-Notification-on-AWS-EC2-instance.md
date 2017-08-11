@@ -53,6 +53,14 @@ _Note: If the main memory space is not sufficient, the JVM will throw an insuffi
    sudo supervisorctl restart all
    ```
 
-### Setup Nginx
+### Update Apache server configuration
 
-Follow [these steps](https://www.packtpub.com/books/content/how-deploy-simple-django-app-using-aws) to run Django in AWS. 
+1. Run the following cmd: ``` a2enmod rewrite ```, ``` a2enmod proxy ``` and ``` a2enmod proxy_wstunnel ```
+2. Inside the `/path_to/apache2/sites-enabled/000-default.conf`, copy and paste following lines inside ``` <VirtualHost *:80> </VirtualHost> ```
+    ```
+    RewriteEngine on
+    RewriteCond %{HTTP:UPGRADE} ^WebSocket$ [NC,OR]
+    RewriteCond %{HTTP:CONNECTION} ^Upgrade$ [NC]
+    RewriteRule .* ws://127.0.0.1:9099%{REQUEST_URI} [P,QSA,L]
+    ```
+3. Restart the apache server. On a computer running Ubuntu, the command is `sudo service apache2 restart`
