@@ -1,0 +1,4 @@
+1. Install [openjdk8](https://askubuntu.com/questions/464755/how-to-install-openjdk-8-on-14-04-lts) (do not install openjdk9, causes [Kafka Unrecognized VM option 'PrintGCDateStamps'](https://stackoverflow.com/questions/36970622/kafka-unrecognized-vm-option-printgcdatestamps) error)
+2. Install Apache Kafka, follow the steps given [here](https://www.digitalocean.com/community/tutorials/how-to-install-apache-kafka-on-ubuntu-14-04). Use [Kafka v10.2.1](http://ftp.cixug.es/apache/kafka/0.10.2.1/kafka_2.12-0.10.2.1.tgz)
+
+_Note: If the main memory space is not sufficient, the JVM will throw an insufficient memory error. To solve this, follow the step given [here](https://stackoverflow.com/questions/34966739/kafka-failed-to-map-1073741824-bytes-for-committing-reserved-memory)._
