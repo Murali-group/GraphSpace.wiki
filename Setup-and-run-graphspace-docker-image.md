@@ -1,6 +1,3 @@
-### Setup docker
-Follow [this](https://docs.docker.com/compose/install/) tutorial to install docker in Ubuntu.
-
 ### Running Docker
 The reason we have a [docker image](https://hub.docker.com/r/melvin15may/graphspace-test/) is to make it easier for you to run GraphSpace on your local machine. Follow these steps to run the graphspace docker image on your machine:
 1. Clone the [GraphSpace repo](https://github.com/melvin15may/GraphSpace), branch [e#264-docker-diff](https://github.com/melvin15may/GraphSpace/tree/e%23264-docker-diff).
@@ -25,12 +22,13 @@ Learn more about editing docker images read [this](https://rominirani.com/docker
 ##### Installed Packages
 * Python v2.7.13
 * Node
-* Java v9
+* Bower
+* Java v8
 * PostgreSQL
 * Elasticsearch v5.5.1
 * Kafka v10.2
 * Redis
-* Supervisor
+* Supervisord
 
 All the terminal commands can be found in the `docker_command.sh` file in the docker image. Current content of the file is as follows:
 ```
