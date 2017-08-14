@@ -3,7 +3,7 @@ Follow [this](https://docs.docker.com/compose/install/) tutorial to install dock
 
 ### Implementation
 The GraphSpace docker image has been implemented in 2 ways:
-1. Automated build using DockerFile  [_More_](https://github.com/Murali-group/GraphSpace/wiki/Build-and-run-GraphSpace-docker-image-using-DockerFile)
+1. Automated build using DockerFile (Recommended)  [_More_](https://github.com/Murali-group/GraphSpace/wiki/Build-and-run-GraphSpace-docker-image-using-DockerFile)
 2. Rigid docker image  [_More_](https://github.com/Murali-group/GraphSpace/wiki/Setup-and-run-graphspace-docker-image)
 
 ### Installed Packages
