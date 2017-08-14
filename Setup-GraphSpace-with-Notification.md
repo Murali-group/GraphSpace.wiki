@@ -1,16 +1,10 @@
-This page gives the step-by-step guide to installing all the tools required to run GraphSpace with notification support. Continue with these steps after completely setting up GraphSpace from branch [e#264](https://github.com/melvin15may/GraphSpace/tree/e%23264).
+This page gives step-by-step guide to installing all the tools required to run GraphSpace with notification support. Continue with these steps if you already have an older version of GraphSpace installed. If you are new to GraphSpace, please follow steps in the README.
 
 ### Setup Redis
-Follow the steps given [here](
-https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-redis-on-ubuntu-16-04) to install Redis.
-
-_Note: An error on starting Redis server is [MISCONF](https://stackoverflow.com/questions/19581059/misconf-redis-is-configured-to-save-rdb-snapshots) error. Solution [here](https://stackoverflow.com/questions/19581059/misconf-redis-is-configured-to-save-rdb-snapshots/19673424#19673424)._
+Follow the steps given [here](https://github.com/Murali-group/GraphSpace/wiki/Install-Redis) to install Redis.
 
 ### Setup Apache Kafka
-1. Install [openjdk8](https://askubuntu.com/questions/464755/how-to-install-openjdk-8-on-14-04-lts) (do not install openjdk9, causes [Kafka Unrecognized VM option 'PrintGCDateStamps'](https://stackoverflow.com/questions/36970622/kafka-unrecognized-vm-option-printgcdatestamps) error)
-2. Install Apache Kafka, follow the steps given [here](https://www.digitalocean.com/community/tutorials/how-to-install-apache-kafka-on-ubuntu-14-04). Use [Kafka v10.2.1](http://ftp.cixug.es/apache/kafka/0.10.2.1/kafka_2.12-0.10.2.1.tgz)
-
-_Note: If the main memory space is not sufficient, the JVM will throw an insufficient memory error. To solve this, follow the step given [here](https://stackoverflow.com/questions/34966739/kafka-failed-to-map-1073741824-bytes-for-committing-reserved-memory)._
+Follow the steps given [here](https://github.com/Murali-group/GraphSpace/wiki/Install-Apache-Kafka).
 
 ### Setup Supervisor: A Process Control System
 
