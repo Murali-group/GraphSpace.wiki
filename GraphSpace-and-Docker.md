@@ -18,4 +18,4 @@ The GraphSpace docker image has been implemented in 2 ways:
 * Supervisord
 
 ### Contributing
-If you want to add/remove packages, please follow instructions [here](https://github.com/Murali-group/GraphSpace/wiki/Build-and-run-GraphSpace-docker-image-using-DockerFile#upgrade-docker).
+If you want to add/remove packages, please follow the instructions given [here](https://github.com/Murali-group/GraphSpace/wiki/Build-and-run-GraphSpace-docker-image-using-DockerFile#upgrade-docker).
