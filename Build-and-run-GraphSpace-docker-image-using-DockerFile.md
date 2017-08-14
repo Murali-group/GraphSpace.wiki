@@ -9,11 +9,15 @@ The reason we have a [docker image](https://hub.docker.com/r/melvin15may/graphsp
    ```
    sudo docker build -t graphspace-test:local /home/ubuntu/Documents/GraphSpace
    ``` 
-3. Run docker 
+3. Change the name of image in `docker-compose.yml` file:
+   ```
+   image: <name-of-docker-image>
+   ```
+4. Run docker 
    ```
    sudo docker-compose up
    ```
-4. Go to `0.0.0.0:8000` in your browser to access GraphSpace.
+5. Go to `0.0.0.0:8000` in your browser to access GraphSpace.
 
 ### Upgrade Docker
 Follow these steps:
