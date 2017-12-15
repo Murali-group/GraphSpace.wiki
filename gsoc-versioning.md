@@ -1,4 +1,4 @@
-# Git for GraphSpace
+# GraphSpace: Git for graphs
 
 ### Background
 
