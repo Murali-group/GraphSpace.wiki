@@ -8,7 +8,7 @@ Overall, GraphSpace provides a rich set of user-friendly features designed to en
 
 ### Goal
 
-The aim of this project is to implement a real-time comment system which will allow users to comment on graphs and discuss ideas with each other using GraphSpace web interface. This project can be further divided into three sub goals:
+The aim of this project is to implement a real-time comment system which will allow users to comment on graphs and discuss ideas with each other using GraphSpace web interface. This project has three sub goals:
 
 - **Design a user interface for comments**. This interface should allow users to use comments as a way to discuss or share ideas with their collaborators for a given graph. For example, "Comments" on Google docs which allow users to discuss ideas seamlessly. We would like to build a similar system but for graphs. But, since it is a graph, the elements to comment on will be nodes and edges instead of words.
 
