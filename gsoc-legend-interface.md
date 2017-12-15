@@ -87,5 +87,6 @@ This project has a three main goals:
 
 List skills/technologies that the student should be familiar with. 
 
-Python, Django, HTML, JS, Jquery, CSS  (essential)
-Databases(SQL), Git (nice to have)
+- Python, Django, HTML, JS, Jquery, CSS  (essential)
+
+- Databases(SQL), Git (nice to have)
