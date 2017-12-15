@@ -8,7 +8,7 @@ GraphSpace is an easy-to-use web-based platform collaborating research groups ca
 
 The aim of this project is to implement a real-time system that will allow users to comment on graphs and discuss ideas with each other using the GraphSpace web interface. This project has three sub goals:
 
-- **Design a user interface for comments**. This interface should allow users to use comments as a way to discuss or share ideas with their collaborators for a given graph. For example, "Comments" on Google docs which allow users to discuss ideas seamlessly. We would like to build a similar system but for graphs. But, since it is a graph, the elements to comment on will be nodes and edges instead of words.
+- **Design a user interface for comments**. When visualizing a graph, this interface should allow users to use comments as a means to discuss or share ideas with their collaborators for a given graph, analogous to the way "Comments" on Google Docs allow users to discuss ideas on text documents. Being applicable to graphs, the comment system on GraphSpace should apply to node, edges, groups of nodes, and subgraphs. 
 
 - **Develop web service for real time comments**. In GSoC 2017, one of the students implemented a real time notifications in GraphSpace. We would like to use the same architecture to implement real time comments. This task will involve going through code and understanding how real-time notifications are supported in GraphSpace via sockets.
 
