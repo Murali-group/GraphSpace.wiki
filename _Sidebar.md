@@ -8,6 +8,6 @@
         - [CyGraphSpace](gsoc-cygraphspace)
     4. [2018 Projects](2018-gsoc-projects)
         - [Comment system](gsoc-comments)
-        - [Version control system](gsoc-versioning)
+        - [Git for graphs](gsoc-versioning)
         - [Graph Compare](gsoc-compare)
         - [Machine readable legend](gsoc-legend-interface)
