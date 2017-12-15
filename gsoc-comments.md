@@ -18,5 +18,5 @@ The aim of this project is to implement a real-time system that will allow users
 
 List skills/technologies that the student should be familiar with. 
 
-- Python, Django, HTML, JS, Jquery, CSS, Databases(SQL), Kafka  (essential)
+- Python, Django, HTML, JS, Jquery, CSS, Databases (SQL), Kafka  (essential)
 - Git, Cytoscape.js (nice to have)
