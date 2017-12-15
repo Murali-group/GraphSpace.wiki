@@ -8,11 +8,11 @@ GraphSpace is an easy-to-use web-based platform collaborating research groups ca
 
 The aim of this project is to implement a real-time system that will allow users to comment on graphs and discuss ideas with each other using the GraphSpace web interface. This project has three sub goals:
 
-- **Design a user interface for comments**. When visualizing a graph, this interface should allow users to use comments as a means to discuss or share ideas with their collaborators for a given graph, analogous to the way "Comments" on Google Docs allow users to discuss ideas on text documents. Being applicable to graphs, the comment system on GraphSpace should apply to node, edges, groups of nodes, and subgraphs. 
+- **Design a user interface for creating comments**. When visualizing a graph, this interface should allow users to add comments as a means to discuss or share ideas with their collaborators for a given graph, analogous to the way "Comments" on Google Docs allow users to discuss ideas on text documents. Being applicable to graphs, the comment system on GraphSpace should apply to node, edges, groups of nodes, and subgraphs, or even the entire graph. Comments can be applicable only to a specific layout as well. There should be a way to mark comments as resolved.
 
-- **Develop web service for real time comments**. In GSoC 2017, one of the students implemented a real time notifications in GraphSpace. We would like to use the same architecture to implement real time comments. This task will involve going through code and understanding how real-time notifications are supported in GraphSpace via sockets.
+- **Develop a web service for real time comments**. In GSoC 2017, one of the students working on GraphSpace implemented a real-time notification system. We would like to use the same architecture to implement real time storage, querying, and recovery of comments. This task will involve studying the code to understand how GraphSpace uses sockets to support real-time notifications.
 
-- **Integrate web service with user interface**. Finally, integrate the web-service with the user interface to implement an end-to-end user flow.
+- **Integrate the web service with the user interface**. Finally, integrate the web-service with the user interface to implement an end-to-end user flow.
 
 **Skills**
 
