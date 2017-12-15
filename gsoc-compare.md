@@ -1,4 +1,4 @@
-# Implement an interface to compare graphs in GraphSpace
+# GraphSpace: "Diffs" for graphs
 
 ### Background
 
