@@ -21,4 +21,4 @@ The aim of this project is to implement a real-time comment system which will al
 List skills/technologies that the student should be familiar with. 
 
 - Python, Django, HTML, JS, Jquery, CSS, Databases(SQL), Kafka  (essential)
-- Git (nice to have)
+- Git, Cytoscape.js (nice to have)
