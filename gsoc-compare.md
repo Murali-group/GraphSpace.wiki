@@ -30,3 +30,16 @@ List skills/technologies that the student should be familiar with.
 
 - Python, Cytoscape.js, HTML, JS, Jquery, CSS  (essential)
 - Django (nice to have)
+
+### Public Repository
+
+https://github.com/Murali-group/GraphSpace/
+
+### Potential Mentors
+[Aditya Bharadwaj](https://adbharadwaj.github.io/)
+[T. M. Murali](http://bioinformatics.cs.vt.edu/~murali/)
+
+### Contact
+
+[adb@vt.edu](adb@vt.edu)
+[murali@cs.vt.edu](murali@cs.vt.edu)
