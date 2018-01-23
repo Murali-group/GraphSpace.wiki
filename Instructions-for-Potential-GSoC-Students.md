@@ -1,5 +1,3 @@
-# Instructions for Potential GSoC Students
-
 ## Welcome to GraphSpace developer community!
 
 Here are few instructions which will help you get started with GraphSpace and start making a contribution to it.
