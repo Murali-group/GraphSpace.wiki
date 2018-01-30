@@ -1,0 +1,1 @@
+If you face errors while installing GraphSpace, please refer to the following list [common roadblocks faced while installing GraphSpace locally](common-error-installation) by other developers.
