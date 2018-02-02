@@ -20,3 +20,17 @@ Running migrations:
 install.sh: 5: install.sh: bower: not found
 
 ```
+
+### Bower Proxy Configuration!
+
+If you are working behind a proxy, please install [bower](https://bower.io/), add proxy settings in `.bowercc` file present in the root directory of the project as follows and then run `sudo bower install`. 
+
+##### `.bowercc`:
+```
+{
+  "directory": "bower_components", 
+  "proxy": "http://yourProxy:yourPort",
+  "https-proxy":"http://yourProxy:yourPort",
+}
+
+```
