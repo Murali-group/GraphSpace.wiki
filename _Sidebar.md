@@ -3,6 +3,7 @@
 2. [Google Summer of Code (GSoC)](gsoc)
     1. [Instructions for Potential GSoC Students](Instructions-for-Potential-GSoC-Students)
     2. [Instructions for GSoC Students](Instructions-for-GSoC-Students)
+        - [Proposal Template](proposal-template)
     3. [Instructions for GSoC Mentors](Instructions-for-new-GSoC-Mentors)
     4. [2017 Projects](2017-gsoc-projects)
         - [Python Client](gsoc-python-library)
