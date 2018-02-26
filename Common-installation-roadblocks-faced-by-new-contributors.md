@@ -34,3 +34,9 @@ If you are working behind a proxy, please install [bower](https://bower.io/), ad
 }
 
 ```
+
+### Error: ConnectError(<urllib3.connection.HTTPConnectoin object ...)
+
+![](https://user-images.githubusercontent.com/19632768/35480428-add937ca-0433-11e8-868b-cdb36f673e24.png)
+
+The above mentioned error occurs while uploading a graph when elasticsearch is not running on your machine. Use these [instructions to install elasticsearch](https://github.com/Murali-group/GraphSpace/wiki/Steps-for-setting-up-ElasticSearch-on-AWS).
