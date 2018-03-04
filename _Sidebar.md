@@ -1,5 +1,7 @@
 1. [Home](.)
 2. [Installation Instructions](Installation-Instructions)
+    1. [Running GraphSpace Locally](Running-GraphSpace-Locally)
+    2. [Running GraphSpace on Apache](Running-GraphSpace-on-Apache)
 2. [Google Summer of Code (GSoC)](gsoc)
     1. [Instructions for Potential GSoC Students](Instructions-for-Potential-GSoC-Students)
     2. [Instructions for GSoC Students](Instructions-for-GSoC-Students)
