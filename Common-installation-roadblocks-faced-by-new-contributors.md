@@ -50,3 +50,10 @@ When you run psql, if the following show up
 and the psql window will close automatically after you press any key, you may need to enter the password for the database superuser (postgres) right after 
 `Password for user postgres:`. 
 
+### Bower does not work properly
+
+If the pages of GraphSpace are disordered, you may need to run the following commands in cmd Prompt:
+* `bower uninstall bootstrap`
+* `bower install bootstrap#3.3.7`
+Because bower installs bootstrap v4 automatically, however, GraphSpace supports bootstrap v3.3.7.
+
