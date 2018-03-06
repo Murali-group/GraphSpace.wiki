@@ -11,8 +11,8 @@ GraphSpace has three dummy users:
 # **Requirements**
 Please install the following packages or make sure they are already installed. 
 
-1. [Python v2.7.10](https://www.python.org/downloads/release/python-2710/) (Use )
-2. [postgreSQL](https://github.com/Murali-group/GraphSpace/wiki/PostgreSQL-Installation)
+1. [Python v2.7.10](https://www.python.org/downloads/release/python-2710/)
+2. [PostgreSQL](https://github.com/Murali-group/GraphSpace/wiki/PostgreSQL-Installation)
 3. [virtualenv](https://virtualenv.pypa.io/en/stable/installation/)
 4. [bower](https://bower.io/)
 5. [ElasticSearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/windows.html)
