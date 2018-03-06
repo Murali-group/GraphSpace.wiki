@@ -40,3 +40,9 @@ If you are working behind a proxy, please install [bower](https://bower.io/), ad
 ![](https://user-images.githubusercontent.com/19632768/35480428-add937ca-0433-11e8-868b-cdb36f673e24.png)
 
 The above mentioned error occurs while uploading a graph when elasticsearch is not running on your machine. Use these [instructions to install elasticsearch](https://github.com/Murali-group/GraphSpace/wiki/Steps-for-setting-up-ElasticSearch-on-AWS).
+
+Run SQL Shell (psql) on Windowns10 after PostgreSQL installed:
+Error: "psql: fe_sendauth: no password supplied
+        Press any key to continue . . .", the psql window will close automatically after I press any key.
+How to solve: enter the password for the database superuser (postgres) right after "Password for user postgres:". 
+
