@@ -43,7 +43,6 @@ The above mentioned error occurs while uploading a graph when elasticsearch is n
 
 
 ### Run SQL Shell (psql) on Windowns10 after PostgreSQL installed: 
-`install.sh: 5: install.sh: bower: not found`
 
 When you run psql, if the following show up 
 
@@ -53,5 +52,5 @@ Press any key to continue . . .`,
 
 and the psql window will close automatically after you press any key, you may need to enter the password for the database superuser (postgres) right after 
 
-'Password for user postgres:'. 
+`Password for user postgres:`. 
 
