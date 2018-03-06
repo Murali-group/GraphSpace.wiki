@@ -41,6 +41,7 @@ If you are working behind a proxy, please install [bower](https://bower.io/), ad
 
 The above mentioned error occurs while uploading a graph when elasticsearch is not running on your machine. Use these [instructions to install elasticsearch](https://github.com/Murali-group/GraphSpace/wiki/Steps-for-setting-up-ElasticSearch-on-AWS).
 
+```
 ### Run SQL Shell (psql) on Windowns10 after PostgreSQL installed
 
 # Error: 
