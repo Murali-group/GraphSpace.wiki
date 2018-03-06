@@ -9,7 +9,9 @@ GraphSpace has three dummy users:
 3. Username: user3@example.com Password: user3
 
 # **Requirements**
-1. [Python v2.7.10](https://www.python.org/downloads/release/python-2710/)
+Please install the following packages or make sure they are already installed. 
+
+1. [Python v2.7.10](https://www.python.org/downloads/release/python-2710/) (Use )
 2. [postgreSQL](https://github.com/Murali-group/GraphSpace/wiki/PostgreSQL-Installation)
 3. [virtualenv](https://virtualenv.pypa.io/en/stable/installation/)
 4. [bower](https://bower.io/)
