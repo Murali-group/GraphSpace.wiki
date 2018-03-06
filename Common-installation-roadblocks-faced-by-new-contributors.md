@@ -43,6 +43,7 @@ The above mentioned error occurs while uploading a graph when elasticsearch is n
 
 
 ### Run SQL Shell (psql) on Windowns10 after PostgreSQL installed: 
+`install.sh: 5: install.sh: bower: not found`
 
 When you run psql, if the following show up 
 
