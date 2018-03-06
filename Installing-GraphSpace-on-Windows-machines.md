@@ -18,11 +18,10 @@ GraphSpace has three dummy users:
 # **Running GraphSpace locally**
 In order to run GraphSpace, please install postgreSQL and both the Python runtime and development environments. We have tested GraphSpace with Python v2.7.10 and postgreSQL v9.6.2. GraphSpace does not support Python v3. GraphSpace performs best on either Mozilla Firefox or Google Chrome browsers. The following steps describe how to install Python packages required by GraphSpace, download the GraphSpace code, and set up and start the server. The following instructions should apply to computers running Windows Operating System. The current build instructions has been tested on Windows 10.
 
-1. Download the GraphSpace code by running `git clone https://github.com/Murali-group/GraphSpace.git` or by downloading the latest release: https://github.com/Murali-group/GraphSpace/releases.
-2. Visit the GraphSpace directory: `cd GraphSpace`
-3. Create a virtual environment for the project: `virtualenv venv`
-4. Start using the virtual environment by typing the following command in cmd Prompt: `venv\Scripts\activate`
-5. In `/graphspace/settings/local.py` file, change the postgres user credentials:
+1. Make sure ElasticSearch service is running : [Running ElasticSearch as a service on Windows](https://www.elastic.co/guide/en/elasticsearch/reference/2.3/setup-service-win.html)
+2. [Install Bower](https://bower.io/)
+3. Download the GraphSpace code by running `git clone https://github.com/Murali-group/GraphSpace.git` or by downloading the latest release: https://github.com/Murali-group/GraphSpace/releases.
+4. In `/graphspace/settings/local.py` file, change the postgres user credentials:
 ```
 DATABASES = {
      'default': {
@@ -35,13 +34,16 @@ DATABASES = {
      }
  }
  ```
-6. Make sure ElasticSearch service is running : [Running ElasticSearch as a service on Windows](https://www.elastic.co/guide/en/elasticsearch/reference/2.3/setup-service-win.html)
-7. Run the following commands in cmd Prompt :
+
+5. Visit the GraphSpace directory: `cd GraphSpace`
+6. Create a virtual environment for the project: `virtualenv venv`
+7. Start using the virtual environment by typing the following command in cmd Prompt: `venv\Scripts\activate`
+8. Run the following commands in cmd Prompt :
 * `python setup.py install`
 * `python manage.py migrate --settings=graphspace.settings.local`
 * `bower install`
-8. Finally, start the GraphSpace server: `python manage.py runserver --settings=graphspace.settings.local`
-9. Visit `http://localhost:8080` and enjoy using GraphSpace!
+9. Finally, start the GraphSpace server: `python manage.py runserver --settings=graphspace.settings.local`
+10. Visit `http://localhost:8080` and enjoy using GraphSpace!
 # **Documentation**
 GraphSpace has extensive documentation on the [user interface](http://docs.graphspace.org/en/latest/Quick_Tour_of_GraphSpace.html#welcome-screen), the [REST API](http://docs.graphspace.org/en/latest/Programmers_Guide.html#graphspace-rest-api) and a [Python package for programmatic interaction](http://manual.graphspace.org/projects/graphspace-python/en/latest/tutorial/index.html).
 # **Contributing**
