@@ -39,6 +39,13 @@ DATABASES = {
 6. Create a virtual environment for the project: `virtualenv venv`
 7. Start using the virtual environment by typing the following command in cmd Prompt: `venv\Scripts\activate`
 8. Run the following commands in cmd Prompt :
+* `pip install django==1.9.7`
+* `pip install urllib3`
+* `pip install psycopg2`
+* `pip install networkx`
+* `Pip install bcrypt`
+* `pip install django-analytical`
+* `pip install python-dateutil`
 * `python setup.py install`
 * `python manage.py migrate --settings=graphspace.settings.local`
 * `bower install`
