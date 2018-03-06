@@ -44,7 +44,13 @@ The above mentioned error occurs while uploading a graph when elasticsearch is n
 
 ### Run SQL Shell (psql) on Windowns10 after PostgreSQL installed: 
 
-When you run psql, if the follow show up 
-'psql: fe_sendauth: no password supplied'
-'Press any key to continue . . .', and the psql window will close automatically after you press any key, you may need to enter the password for the database superuser (postgres) right after 'Password for user postgres:'. 
+When you run psql, if the following show up 
+
+`psql: fe_sendauth: no password supplied
+
+Press any key to continue . . .`, 
+
+and the psql window will close automatically after you press any key, you may need to enter the password for the database superuser (postgres) right after 
+
+'Password for user postgres:'. 
 
