@@ -49,3 +49,18 @@ If the pages of GraphSpace are disordered, you may need to run the following com
 * `bower install bootstrap#3.3.7`
 
 Because bower installs bootstrap v4 automatically, however, GraphSpace supports bootstrap v3.3.7.
+
+
+### Can not access PostgreSQL database through SQL Shell (sqls) in Windows.
+
+When you install the PostgreSQL in Windows, you are required to setup the password for the database superuser (postgres). Please remember this password and keep it safe. It is necessary when you access the PostgreSQL database. 
+Example: Run sqls, you may see 
+`Server [localhost]:`
+`Database [postgres]:`
+`Port [5432]:`
+`Username [postgres]:`
+`Password for user postgres:`
+In order to access the PostgreSQL database, you need to enter the password for the database superuser (postgres) right after `Password for user postgres:`. You don’t need to provide anything on the first four rows. 
+
+
+
