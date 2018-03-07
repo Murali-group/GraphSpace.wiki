@@ -42,17 +42,9 @@ If you are working behind a proxy, please install [bower](https://bower.io/), ad
 The above mentioned error occurs while uploading a graph when elasticsearch is not running on your machine. Use these [instructions to install elasticsearch](https://github.com/Murali-group/GraphSpace/wiki/Steps-for-setting-up-ElasticSearch-on-AWS).
 
 
-### Run SQL Shell (psql) on Windows 10 after PostgreSQL installed: 
-
-When you run psql, if the following show up 
-`psql: fe_sendauth: no password supplied`
-`Press any key to continue . . .`, 
-and the psql window will close automatically after you press any key, you may need to enter the password for the database superuser (postgres) right after 
-`Password for user postgres:`. 
-
 ### Bower does not work properly
 
-If the pages of GraphSpace are disordered, you may need to run the following commands in cmd Prompt:
+If the pages of GraphSpace are disordered, you may need to run the following commands in Command Prompt (cmd) or Windows PowerShell:
 * `bower uninstall bootstrap`
 * `bower install bootstrap#3.3.7`
 
