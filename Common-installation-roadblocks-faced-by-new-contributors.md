@@ -56,8 +56,8 @@ Because bower installs bootstrap v4 automatically, however, GraphSpace supports 
 When you install the PostgreSQL in Windows, you are required to setup the password for the database superuser (postgres). Please remember this password and keep it safe. It is necessary when you access the PostgreSQL database. 
 
 Example: Run sqls, you may see<br /> 
-`Server [localhost]:`<br />
-`Database [postgres]:`<br />
+`Server [localhost]:<br />
+Database [postgres]:`<br />
 `Port [5432]:`<br />
 `Username [postgres]:`<br />
 `Password for user postgres:`<br />
