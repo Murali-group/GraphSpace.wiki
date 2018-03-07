@@ -60,10 +60,10 @@ Example: Run sqls, you may see
 Server [localhost]:
 Database [postgres]:
 Port [5432]:
-`Username [postgres]:`<br />
-`Password for user postgres:`<br />
+Username [postgres]:
+Password for user postgres:
 ```
-In order to access the PostgreSQL database, you need to enter the password for the database superuser (postgres) right after `Password for user postgres:`. You don’t need to provide anything on the first four rows. 
+In order to access the PostgreSQL database, you need to enter the password for the database superuser (postgres) right after `Password for user postgres:`. You don’t need to enter anything on the first four rows. 
 
 
 
