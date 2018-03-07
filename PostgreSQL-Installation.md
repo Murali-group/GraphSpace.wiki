@@ -7,7 +7,7 @@
 
 After installing postgreSQL you need to create two extensions, run the following command in `psql`:
 ```
-\c <your database name>
+\c <database name>
 create extension btree_gin;
 create extension pg_trgm;
 ```
