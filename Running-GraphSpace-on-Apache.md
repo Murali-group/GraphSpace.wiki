@@ -3,7 +3,9 @@ This section describes the steps required to launch GraphSpace on a server that 
 1. Follow instructions 1-5 in `Running GraphSpace locally`
 2. Add settings file `production.py` by copying local settings file. `cp graphspace/settings/local.py graphspace/settings/`
 3. Update your `production.py` settings file.
+
   (a). InSet `URL_PATH` to the URL where your server will be running.  *Note: Please add the ending '/' character at the end of this value: For example: http://graphspace.org/*
+
   (b). Modify the `PATH` to point to where GraphSpace directory exists.  *Note: Please add the ending '/' character at the end of this value: For example: /home/ubuntu/GraphSpace/*
 4. Visit the `apache2` directory: `cd /path_to/apache2`. An example of the full path to this directory is `/etc/apache2`.
 5. Navigate to the `sites-enabled` directory: `cd sites-enabled`
