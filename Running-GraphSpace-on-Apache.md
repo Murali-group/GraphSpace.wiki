@@ -1,6 +1,6 @@
 This section describes the steps required to launch GraphSpace on a server that has `apache2` running on it.  First, please follow the steps in **Running GraphSpace locally**.  Next, execute the instructions below. 
 
-1. Create a directory for python-eggs. `mkdir /path_to_python_eggs`
+1. Create a directory for python_eggs. `mkdir /path_to_python_eggs`
 2. Follow instructions 1-5 in `Running GraphSpace locally`
 3. Add settings file `production.py` by copying local settings file. `cp graphspace/settings/local.py graphspace/settings/production.py`
 4. Update your `production.py` settings file.
@@ -9,7 +9,7 @@ This section describes the steps required to launch GraphSpace on a server that 
 5. Visit the `apache2` directory: `cd /path_to/apache2`. An example of the full path to this directory is `/etc/apache2`.
 6. Navigate to the `sites-enabled` directory: `cd sites-enabled`
 7. Create a file called `graphspace.conf` and access this file using admin privileges: `sudo vim graphspace.conf'
-8. Inside this file, copy and paste following lines, after replacing all `path_to_GraphSpace` with the name of the directory where you downloaded GraphSpace and replacing `path_to_python-eggs` with the name of the directory where you created python-eggs at the beginning:
+8. Inside this file, copy and paste following lines, after replacing all `path_to_GraphSpace` with the name of the directory where you downloaded GraphSpace and replacing `path_to_python_eggs` with the name of the directory for python_eggs you created at the beginning:
 
  ```
 WSGIDaemonProcess GraphSpace python-path=/path_to_GraphSpace:/path_to_GraphSpace/venv/lib/python2.7/site-packages/ python-eggs=/path_to_python_eggs
@@ -23,9 +23,9 @@ WSGIScriptAlias / /path_to_GraphSpace/graphspace/wsgi.py
      </Files>
   </Directory>
   
-  Alias /static/ /path_to_GraphSpace/graphs/static/
+  Alias /static/ /path_to_GraphSpace/static/
   
-  <Directory /path_to_GraphSpace/graphs/static/>
+  <Directory /path_to_GraphSpace/static/>
       Require all granted
   </Directory>
   
