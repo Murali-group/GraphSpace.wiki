@@ -6,7 +6,7 @@ GraphSpace is using Apache Web Server on Ubuntu 16.0.4. We install SSL certifica
  sudo apt-get update
  sudo apt-get install python-certbot-apache
 ```
-2. Add virtual host file (Example:graphspace.org.conf) of the domain (Example: www.graphspace.org) by copying the default virtual host file called 000-default.conf:
+2. Add virtual host file (example:graphspace.org.conf) of the domain (example: www.graphspace.org) by copying the default virtual host file called 000-default.conf:
    `sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/graphspace.org.conf`
 3. Open the virtual host file: `sudo vim /etc/apache2/sites-available/graphspace.org.conf`
 4. Edit the virtual host file as this:
