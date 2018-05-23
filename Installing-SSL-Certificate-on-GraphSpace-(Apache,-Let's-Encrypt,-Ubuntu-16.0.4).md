@@ -23,7 +23,7 @@ GraphSpace is using Apache Web Server on Ubuntu 16.0.4. We install SSL certifica
 5. Use the `a2ensite` tool to enable the site: `sudo a2ensite graphspace.org.conf`
 6. Disable the default site defined in `000-default.conf`: `sudo a2dissite 000-default.conf`
 7. Restart Apache to make these changes take effect: `sudo service apache2 restart`
-8. Set up the SSL certificate: `sudo certbot --apache -d www.graphspace.org`. Now you can download the certificate files at `/etc/letsencrypt/live`, and verify the status of SSL certificate from `https://www.ssllabs.com/ssltest/analyze.html?d=www.graphspace.org&latest`
+8. Set up the SSL certificate: `sudo certbot --server https://acme-v02.api.letsencrypt.org/directory --apache -d www.graphspace.org`. Now you can download the certificate files at `/etc/letsencrypt/live`, and verify the status of SSL certificate from `https://www.ssllabs.com/ssltest/analyze.html?d=www.graphspace.org&latest`
 9. Make SSL auto-renew: `sudo certbot renew --dry-run`
 10. Repeat the steps 2-9 to secure any new domain or subdomain.
 
