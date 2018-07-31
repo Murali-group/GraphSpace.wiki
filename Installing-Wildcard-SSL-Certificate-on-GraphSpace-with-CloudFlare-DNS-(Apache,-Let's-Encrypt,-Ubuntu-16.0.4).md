@@ -25,8 +25,7 @@ dns_cloudflare_api_key = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 dns_cloudflare_email = graphspace@vt.edu
 ```
 5. Edit the default cli.ini file of letsencrypt:
-`sudo vim /etc/letsencrypt/cli.ini`
-Add the following codes to it
+`sudo vim /etc/letsencrypt/cli.ini`. Add the following codes to it:
 ```
 # Let's Encrypt site-wide configuration
 dns-cloudflare-credentials = /etc/letsencrypt/domain.tld.ini
