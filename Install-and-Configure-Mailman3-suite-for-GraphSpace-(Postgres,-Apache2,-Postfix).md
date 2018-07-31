@@ -21,7 +21,7 @@ virtualenv venv-2.7
 source venv-2.7/bin/activate
 cd mailman
 ../venv-3.5/bin/python setup.py develop
-sudo vim var/etc/mailman.cfg   #the path of mailman.cfg can be found from the output of command `mailman info`
+sudo vim var/etc/mailman.cfg   #the path of mailman.cfg can be found from the output of command `../venv-3.5/bin/mailman info`
 ```
 Add following to mailman.cfg:   
 ```
