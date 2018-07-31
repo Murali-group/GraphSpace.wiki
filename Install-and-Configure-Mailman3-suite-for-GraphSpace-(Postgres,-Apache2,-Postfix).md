@@ -154,15 +154,15 @@ relay_domains = graphspace.org   #The mail host
 ```
 Add aliases of email list to `/etc/aliases`. For example, we create the email list `graphspace-users@graphspace.org`. We need to add following to `/etc/aliases`:
  ```
-graphspacejing-users                        lmtp:[127.0.0.1]:8024
-graphspacejing-users-bounces                lmtp:[127.0.0.1]:8024
-graphspacejing-users-confirm                lmtp:[127.0.0.1]:8024
-graphspacejing-users-join                   lmtp:[127.0.0.1]:8024
-graphspacejing-users-leave                  lmtp:[127.0.0.1]:8024
-graphspacejing-users-owner                  lmtp:[127.0.0.1]:8024
-graphspacejing-users-request                lmtp:[127.0.0.1]:8024
-graphspacejing-users-subscribe              lmtp:[127.0.0.1]:8024
-graphspacejing-users-unsubscribe            lmtp:[127.0.0.1]:8024
+graphspace-users                        lmtp:[127.0.0.1]:8024
+graphspace-users-bounces                lmtp:[127.0.0.1]:8024
+graphspace-users-confirm                lmtp:[127.0.0.1]:8024
+graphspace-users-join                   lmtp:[127.0.0.1]:8024
+graphspace-users-leave                  lmtp:[127.0.0.1]:8024
+graphspace-users-owner                  lmtp:[127.0.0.1]:8024
+graphspace-users-request                lmtp:[127.0.0.1]:8024
+graphspace-users-subscribe              lmtp:[127.0.0.1]:8024
+graphspace-users-unsubscribe            lmtp:[127.0.0.1]:8024
 ```
 This has to be done manually for each new list that you create. Whenever you modify `/etc/aliases`, you need to run
  ```
