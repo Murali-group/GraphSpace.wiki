@@ -10,27 +10,27 @@ git clone https://gitlab.com/mailman/mailman-hyperkitty.git
 
 2. Creat a postgres database for Mailman3-suite: `sudo -u <database user name> createdb -O postgres <database name>`. Example:`sudo -u postgres createdb -O postgres mailman`.
 
-3. Make virtual environments
+3. Make virtual environments:
 ```
 pyvenv-3.5 venv-3.5
 virtualenv venv-2.7
-source venv-2.7/bin/activate
 ```
 
 4. Install and configure mailman core: 
 ```
+source venv-2.7/bin/activate
 cd mailman
 ../venv-3.5/bin/python setup.py develop
-sudo vim var/etc/mailman.cfg
+sudo vim var/etc/mailman.cfg   #the path of mailman.cfg can be found from the output of command `mailman info`
 ```
-Add following to mailman.cfg:   #the path of mailman.cfg can be found from the output of `mailman info`
+Add following to mailman.cfg:   
 ```
 [database]
 class: mailman.database.postgresql.PostgreSQLDatabase
 url: postgres://<database user name>:<password>@localhost/<database name>
 ```
 
-5. Install all setup dependencies for Mailman3-suite:
+5. Install all dependencies for Mailman3-suite:
 ```
 cd .. #you are now in the mailman-suite directory
 ../venv-3.5/bin/pip install psycopg2-binary
@@ -44,12 +44,10 @@ pip install django-mailman3
 pip install whoosh
 pip install psycopg2-binary
 sudo apt-get install ruby-sass
-
 ```
 
 6. Edit the following in `sudo vim mailman_suite/settings.py`:
 ```
-#mailman_suite/settings.py
 ALLOWED_HOSTS = ['localhost',
      'email.graphspace.org',   #The URL of mailman_suite django project
      '18.188.234.43',   #The actual public ip addresses of mailman_suite django project
@@ -126,10 +124,11 @@ cd mailman
 ../venv-3.5/bin/mailman start
 cd .. 
 ```
-Now can deactivate virtual environments and return to root. 
+Now you can deactivate virtual environments and return to root. 
 
-10. Confirue Postfix:
-Edit following in `/etc/postfix/main.cf' 
+11. Confirue Postfix
+
+Edit following in `/etc/postfix/main.cf`
 ```
 myhostname = graphspace.org  #The mail host
 alias_maps = hash:/etc/aliases
@@ -171,7 +170,7 @@ sudo newaliases
 sudo service postfix restart
 ```
 
-10. Create file `mailman-suite.conf` in `/etc/apache2/sites-enabled`, and add the following lines to it:
+12. Create file `mailman-suite.conf` in `/etc/apache2/sites-enabled`, and add the following lines to it:
 ```
 <VirtualHost *:80>
 ServerName email.graphspace.org   #The URL of mailman_suite django project
@@ -202,4 +201,3 @@ ServerName email.graphspace.org   #The URL of mailman_suite django project
 </VirtualHost>
 ```
 Restart the apache server: `sudo service apache2 restart`
-
