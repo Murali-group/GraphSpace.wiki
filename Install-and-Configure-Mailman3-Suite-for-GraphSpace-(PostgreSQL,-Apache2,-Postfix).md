@@ -1,4 +1,4 @@
-Pre-requirements: Python v2.7.10, Python v3.4+ (This document used Python v3.5), Apache2, Postfix.
+Pre-requirements: Python v2.7, Python v3.4+ (This document used Python v3.5), Apache2, Postfix.
 
 1. Get all of the necessary source code:
 ```
