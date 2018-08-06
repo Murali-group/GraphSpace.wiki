@@ -12,7 +12,7 @@ sudo ./certbot-auto --os-packages-only
 ./tools/venv.sh
 ```
 3. Activate the environment:
-`source ./certbot/venv/bin/activate`
+`source venv/bin/activate`
 4. Create cloudflare credential file:
 ```
 mkdir /etc/letsencrypt/.secrets
