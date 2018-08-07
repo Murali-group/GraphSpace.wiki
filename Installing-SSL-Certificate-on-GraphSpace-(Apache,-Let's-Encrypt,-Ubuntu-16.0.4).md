@@ -1,29 +1,22 @@
-GraphSpace is using Apache Web Server on Ubuntu 16.0.4. We install SSL certificate from [Let's Encrypt](https://letsencrypt.org/) Certificate Authority (CA). 
+Installing SSL Certificate on GraphSpace (Apache, Let's Encrypt, Ubuntu 16.0.4) 
+GraphSpace is using Apache Web Server on Ubuntu 16.0.4. We install SSL certificate from [Let's Encrypt](https://letsencrypt.org/) Certificate Authority (CA).
 
-1. Follow below comments to install the let's encrypt client:
+1. Obain the latest release source of certbot:
 ```
- sudo add-apt-repository ppa:certbot/certbot
- sudo apt-get update
- sudo apt-get install python-certbot-apache
+git clone https://github.com/certbot/certbot
+cd certbot
+git checkout v0.22.0
 ```
-2. Add virtual host file (example:graphspace.org.conf) of the domain (example: www.graphspace.org) by copying the default virtual host file called 000-default.conf:
-   `sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/graphspace.org.conf`
-3. Open the virtual host file: `sudo vim /etc/apache2/sites-available/graphspace.org.conf`
-4. Edit the virtual host file as this:
-```
- <VirtualHost *:80>
-    ServerAdmin admin@graphspace.org  #The email that site administrator can receive emails through
-    ServerName graphspace.org         #The base domain
-    ServerAlias www.graphspace.org    #The domain name with subdomain
-    DocumentRoot /home/ubuntu/GraphSpace #The directory of your website or web app
-    ErrorLog ${APACHE_LOG_DIR}/error.log
-    CustomLog ${APACHE_LOG_DIR}/access.log combined
-</VirtualHost>
-```
-5. Use the `a2ensite` tool to enable the site: `sudo a2ensite graphspace.org.conf`
-6. Disable the default site defined in `000-default.conf`: `sudo a2dissite 000-default.conf`
-7. Restart Apache to make these changes take effect: `sudo service apache2 restart`
-8. Set up the SSL certificate: `sudo certbot --apache -d www.graphspace.org`. Now you can download the certificate files at `/etc/letsencrypt/live`, and verify the status of SSL certificate from `https://www.ssllabs.com/ssltest/analyze.html?d=www.graphspace.org&latest`
-9. Renew SSL certificate: `sudo certbot renew`
-10. Repeat the steps 2-9 to secure any new domain or subdomain.
 
+2. Install operating system dependencies and environment in ./certbot/venv/:
+```
+sudo ./certbot-auto --os-packages-only
+./tools/venv.sh
+```
+
+3. Activate the environment: `source ./certbot/venv/bin/activate`
+
+4. Obtain the SSL certificate. It is valid for all domain and subdomains that are currently configured in your Apache setup as either virtual hosts or aliases. `sudo env "PATH=$PATH" certbot --apache`
+
+5. Let's Encrypt offers certificates with 90 lifetimes. We recommend that subscribers renew every 60 days. 
+`sudo env "PATH=$PATH" certbot renew`
