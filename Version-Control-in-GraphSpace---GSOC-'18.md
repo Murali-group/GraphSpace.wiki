@@ -33,21 +33,28 @@ Update and delete operations are handled in a similar way using the SQLalchemy r
 
 **Create Graph Version** :
 A graph version is created by default when a new graph is created. 
-Users can also create graph version for existing graphs. Currently, graph versions can only be added using the REST APIs. 
-Example, 
-POST : `http://127.0.0.1:8000/api/v1/graphs/<graph_id>/version/` will create a new graph version for the graph with ID - `graph_id`. More information about REST API usage has been documented in `api specifications`
+Users can also create graph version for existing graphs. Currently, graph versions can only be added using the REST APIs.<br> 
+Example, <br>
+POST : `http://127.0.0.1:8000/api/v1/graphs/<graph_id>/version/` <br>
+This will create a new graph version for the graph with ID - `graph_id`.
 
 **GET/read graph version :**
 When a Graph is opened, all the versions associated with that graph are fetched from the **graph_version** table.
 Specific graph versions can also be fetched using `graph_version_id` <br>
 Example,<br>
-GET : `http://127.0.0.1:8000/api/v1/graphs/<graph_id>/version?owner_email=<user_id>` - Query all the versions of graph with id - `graph_id`. <br>
-GET : `http://127.0.0.1:8000/api/v1/graphs/<graph_id>/version/<graph_version_id>?owner_email=<user_id>` - Query graph version with ID - `graph_version_id` and graph ID - `graph_id`
+GET : `http://127.0.0.1:8000/api/v1/graphs/<graph_id>/version?owner_email=<user_id>` <br>
+Query all the versions of graph with id - `graph_id`. <br>
+GET : `http://127.0.0.1:8000/api/v1/graphs/<graph_id>/version/<graph_version_id>?owner_email=<user_id>` <br>
+Query graph version with ID - `graph_version_id` and graph ID - `graph_id`
 
 **Delete graph version:**
 Non-default graph versions can be deleted using GraphVersion REST API, however, to delete a default graph version a different version needs to be made default before deleting it.<br>
 Example,<br>
-DELETE : `http://127.0.0.1:8000/api/v1/graphs/<graph_id>/version/<graph_version_id>?owner_email=<user_id>`  - This will delete graph version with ID `graph_version_id` for graph with id `graph_id`
+DELETE : `http://127.0.0.1:8000/api/v1/graphs/<graph_id>/version/<graph_version_id>?owner_email=<user_id>`  <br>
+This will delete graph version with ID `graph_version_id` for graph with id `graph_id`
+
+**More information about REST API usage has been documented in `API specifications`** <br>
+[View API RAML as HTML document](https://3x5c8j0mdqavudhhb7owqg-on.drv.tw/GSOC/api.html#)
 
 ### Tests
 
