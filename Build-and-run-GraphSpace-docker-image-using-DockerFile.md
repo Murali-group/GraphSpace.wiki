@@ -1,6 +1,6 @@
 ### Running Docker
 The reason we have a [docker image](https://hub.docker.com/r/melvin15may/graphspace-t/) is to make it easier for you to run GraphSpace on your local machine. Follow these steps to build and run the graphspace docker image on your machine:
-1. Clone the [GraphSpace repo](https://github.com/melvin15may/GraphSpace).
+1. Clone the [GraphSpace repo](https://github.com/melvin15may/GraphSpace/tree/e%23264).
 2. Go to GraphSpace repo.
 2. Run docker 
    ```
