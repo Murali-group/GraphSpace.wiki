@@ -8,6 +8,8 @@ The reason we have a [docker image](https://hub.docker.com/r/melvin15may/graphsp
    ```
 5. Go to `0.0.0.0:8000` in your browser to access GraphSpace.
 
+If you face any problems, please refer to this [issue](https://github.com/Murali-group/GraphSpace/issues/349) and let us know if it doesn't help.
+
 ### Upgrade Docker
 Follow these steps:
 1. Fork the GraphSpace repository.
