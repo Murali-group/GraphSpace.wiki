@@ -12,10 +12,11 @@
 
 
 
-![All Notifications](https://github.com/sushma16/UXDesign/blob/master/AllNotifications.png)
+![All Notifications](https://github.com/sushma16/UXDesign/blob/master/Notifications.png)
 
 * The All Notifications page will show all notifications in the same order as explained above. 
 * Shows a minimum number of notifications (the UI shows 5, but this will probably change) in a table. If there are more than the minimum number of notifications, a button to see the next notifications will appear. 
+* Mark All As Read marks all the notifications in that particular group as read. 
 
 
 ![Activity Log](https://github.com/sushma16/UXDesign/blob/master/ActivityLog.png)
