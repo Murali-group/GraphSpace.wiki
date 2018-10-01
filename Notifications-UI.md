@@ -21,7 +21,7 @@
 
 
 
-
+## All Notifications
 ![All Notifications](https://github.com/sushma16/UXDesign/blob/master/Notifications.png)
 
 * The All Notifications page will show all notifications in the same order as explained above. 
@@ -29,6 +29,7 @@
 * Mark All As Read marks all the notifications in that particular group as read. 
 
 
+## Activity Log
 ![Activity Log](https://github.com/sushma16/UXDesign/blob/master/ActivityLog.png)
 
 * All activity by the user will be shown in an activity log page that stores all activity in a table. 
