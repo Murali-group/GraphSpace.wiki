@@ -41,7 +41,7 @@ DATABASES = {
 5. Create a virtual environment for the project: `virtualenv venv`
 6. Start using the virtual environment by typing the following command in cmd Prompt: `source venv/bin/activate`
 7. Run the following commands in the Command prompt (cmd) or the Windows PowerShell:
-* `
+```
 pip install django==1.9.7`
 pip install urllib3
 pip install psycopg2
@@ -50,8 +50,10 @@ Pip install bcrypt
 pip install django-analytical
 pip install python-dateutil
 python setup.py install
-python manage.py migrate --settings=graphspace.settings.local
 bower install
+python manage.py migrate --settings=graphspace.settings.local
+
+```
 8. Finally, start the GraphSpace server: `python manage.py runserver --settings=graphspace.settings.local`
 9. Visit `http://localhost:8080` and enjoy using GraphSpace!
 # **Documentation**
