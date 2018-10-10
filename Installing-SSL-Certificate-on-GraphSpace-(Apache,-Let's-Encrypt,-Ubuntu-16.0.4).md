@@ -3,71 +3,72 @@ GraphSpace is using Apache Web Server on Ubuntu 16.0.4. We install SSL certifica
 Part I: Install SSL Certificates
 
 1. Obtain the latest release source of certbot:
-```
-git clone https://github.com/certbot/certbot
-cd certbot
-git checkout master
-```
+   ```
+   git clone https://github.com/certbot/certbot
+   cd certbot
+   git checkout master
+   ```
 
 2. Run certbot to fetch your certificates (and remember to change the parameter YOUR_WEBSITE_HERE with your domain name or server IP address, for example, www.graphspace.org).
-```
-sudo ./certbot-auto --debug -v --server https://acme-v01.api.letsencrypt.org/directory certonly -d YOUR_WEBSITE_HERE
-```
-In this step, please select 1 for the following question:
-```
-How would you like to authenticate with the ACME CA?
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-1: Apache Web Server plugin - Beta (apache)
-2: Spin up a temporary webserver (standalone)
-3: Place files in webroot directory (webroot)
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-Select the appropriate number [1-3] then [enter] (press 'c' to cancel): 
-```
+   ```
+   sudo ./certbot-auto --debug -v --server https://acme-v01.api.letsencrypt.org/directory certonly -d 
+   YOUR_WEBSITE_HERE
+   ```
+   In this step, please select 1 for the following question:
+   ```
+   How would you like to authenticate with the ACME CA?
+   - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   1: Apache Web Server plugin - Beta (apache)
+   2: Spin up a temporary webserver (standalone)
+   3: Place files in webroot directory (webroot)
+   - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   Select the appropriate number [1-3] then [enter] (press 'c' to cancel): 
+   ```
 
 
 3. Edit /etc/apache2/sites-enabled/graphspace.conf as following:
-```
-<VirtualHost *:80> 
- ServerName graphspace.org    #Replace all 'grapphspace.org' in this file to your domain name 
- ServerAlias www.graphspace.org    #Replace all 'www.graphspace.org' in this file to your alias name  
- DocumentRoot /path_to_GraphSpace    #Replace all '/path_to_GraphSpace' in this file to the directory where you downloaded GraphSpace, for example, '/home/ubuntu/GraphSpace/'.
+   ```
+   <VirtualHost *:80> 
+   ServerName graphspace.org    #Replace all 'grapphspace.org' in this file to your domain name 
+   ServerAlias www.graphspace.org    #Replace all 'www.graphspace.org' in this file to your alias name  
+   DocumentRoot /path_to_GraphSpace    #Replace all '/path_to_GraphSpace' in this file to the directory where you downloaded GraphSpace, for example, '/home/ubuntu/GraphSpace/'.
 
-# Uncomment these lines if you want to auto-redirect HTTP to HTTPS
-#RewriteEngine on
-#RewriteCond %{SERVER_NAME} =graphspace.org
-#RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
+   # Uncomment these lines if you want to auto-redirect HTTP to HTTPS
+   #RewriteEngine on
+   #RewriteCond %{SERVER_NAME} =graphspace.org
+   #RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 
-#RewriteEngine on
-#RewriteCond %{SERVER_NAME} =www.graphspace.org
-#RewriteRule (.*) https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
+   #RewriteEngine on
+   #RewriteCond %{SERVER_NAME} =www.graphspace.org
+   #RewriteRule (.*) https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 
 
-WSGIDaemonProcess graphspace python-path=/path_to_GraphSpace:/path_to_GraphSpace/venv/lib/python2.7/site-packages/ python-eggs=/path_to_python_eggs
-WSGIProcessGroup graphspace
-WSGIScriptAlias / /path_to_GraphSpace/graphspace/wsgi.py
-WSGIPassAuthorization on
+   WSGIDaemonProcess graphspace python-path=/path_to_GraphSpace:/path_to_GraphSpace/venv/lib/python2.7/site-packages/ python-eggs=/path_to_python_eggs
+   WSGIProcessGroup graphspace
+   WSGIScriptAlias / /path_to_GraphSpace/graphspace/wsgi.py
+   WSGIPassAuthorization on
 
- <Directory /path_to_GraphSpace/graphspace/>
-    <Files wsgi.py>
-        Order deny,allow
-        Require all granted
-    </Files>
- </Directory>
+   <Directory /path_to_GraphSpace/graphspace/>
+       <Files wsgi.py>
+           Order deny,allow
+           Require all granted
+       </Files>
+   </Directory>
  
- Alias /static/ /path_to_GraphSpace/static/
+   Alias /static/ /path_to_GraphSpace/static/
  
- <Directory /path_to_GraphSpace/static/>
-     Require all granted
- </Directory>
+   <Directory /path_to_GraphSpace/static/>
+       Require all granted
+   </Directory>
  
- <Directory /path_to_GraphSpace>
-  Options Indexes FollowSymLinks
-  AllowOverride None
-  Require all granted
- </Directory>
+   <Directory /path_to_GraphSpace>
+       Options Indexes FollowSymLinks
+       AllowOverride None
+       Require all granted
+   </Directory>
 
-</VirtualHost> 
-```
+   </VirtualHost> 
+   ```
 
 4. Create a new SSL config file `graphspace-ssl.conf` in the same directory (i.e. /etc/apache2/sites-enabled/graphspace-ssl.conf), and add the following lines to it.
 ```
