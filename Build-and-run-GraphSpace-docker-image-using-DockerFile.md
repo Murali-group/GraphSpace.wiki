@@ -10,9 +10,11 @@ The reason we have a [docker image](https://hub.docker.com/r/melvin15may/graphsp
 
 3. Purging all dangling and unused images, containers, volumes, and networks
 
-   `docker system prune`
-
-   `docker system prune -a`
+   ``` 
+   # These commands work for Ubuntu 16.04
+   sudo docker system prune
+   sudo docker system prune -a
+   ```
 
 4. Clone the [GraphSpace repo](https://github.com/Murali-group/GraphSpace/tree/notifications).
 
