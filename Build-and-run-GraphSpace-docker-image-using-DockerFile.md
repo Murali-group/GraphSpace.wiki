@@ -1,12 +1,30 @@
 ### Running Docker
 The reason we have a [docker image](https://hub.docker.com/r/melvin15may/graphspace-t/) is to make it easier for you to run GraphSpace on your local machine. Follow these steps to build and run the graphspace docker image on your machine:
-1. Clone the [GraphSpace repo](https://github.com/melvin15may/GraphSpace/tree/e%23264).
-2. Go to GraphSpace repo.
-2. Run docker 
+1. Install Docker
+ 
+   Check out [How To Install and Use Docker on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04) to learn how to install Docker on Ubuntu instances.
+
+2. Install Docker-compose
+
+   Check out [How To Install Docker Compose on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-16-04) to learn how to install Docker Compose on Ubuntu instances.
+
+3. Purging all dangling and unused images, containers, volumes, and networks
+
+   `docker system prune`
+
+   `docker system prune -a`
+
+4. Clone the [GraphSpace repo](https://github.com/Murali-group/GraphSpace/tree/notifications).
+
+   `git clone -b notifications https://github.com/Murali-group/GraphSpace.git`
+
+5. Go to GraphSpace repo.
+
+6. Run docker 
    ```
    sudo docker-compose up
    ```
-5. Go to `0.0.0.0:8000` in your browser to access GraphSpace.
+7. Go to `0.0.0.0:8000` in your browser to access GraphSpace.
 
 If you face any problems, please refer to this [issue](https://github.com/Murali-group/GraphSpace/issues/349) and let us know if it doesn't help.
 
