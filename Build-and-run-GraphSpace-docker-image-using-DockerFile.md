@@ -8,19 +8,20 @@ The reason we have a [docker image](https://hub.docker.com/r/melvin15may/graphsp
 
    Check out [How To Install Docker Compose on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-16-04) to learn how to install Docker Compose on Ubuntu instances.
 
-3. Purging all dangling and unused images, containers, volumes, and networks
+3. Clone the [GraphSpace repo](https://github.com/Murali-group/GraphSpace/tree/notifications).
+
+   `git clone -b notifications https://github.com/Murali-group/GraphSpace.git`
+
+4. Go to GraphSpace repo.
+
+
+5. Purging all dangling and unused images, containers, volumes, and networks
 
    ``` 
    # These commands work for Ubuntu 16.04
    sudo docker system prune
    sudo docker system prune -a
    ```
-
-4. Clone the [GraphSpace repo](https://github.com/Murali-group/GraphSpace/tree/notifications).
-
-   `git clone -b notifications https://github.com/Murali-group/GraphSpace.git`
-
-5. Go to GraphSpace repo.
 
 6. Run docker 
    ```
