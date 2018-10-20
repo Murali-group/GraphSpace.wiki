@@ -102,9 +102,9 @@ Part I: Install SSL Certificates
      </Directory>
 
      SSLEngine on
-     SSLCertificateFile /etc/letsencrypt/live/graphspace.org/cert.pem    #Set SSLCertificateFile to your Certificate path.
-     SSLCertificateKeyFile /etc/letsencrypt/live/graphspace.org/privkey.pem    #Set SSLCertificateKeyFile to your Private Key path.
-     SSLCACertificateFile /etc/letsencrypt/live/graphspace.org/fullchain.pem    #Set SSLCertificateChainFile to your Full Chain path.
+     SSLCertificateFile /<path_to_the_certificates>/cert.pem    #Set SSLCertificateFile to your Certificate path.
+     SSLCertificateKeyFile /<path_to_the_certificates>/privkey.pem    #Set SSLCertificateKeyFile to your Private Key path.
+     SSLCACertificateFile /<path_to_the_certificates>/fullchain.pem    #Set SSLCertificateChainFile to your Full Chain path.
 
    </VirtualHost> 
    </IfModule>
