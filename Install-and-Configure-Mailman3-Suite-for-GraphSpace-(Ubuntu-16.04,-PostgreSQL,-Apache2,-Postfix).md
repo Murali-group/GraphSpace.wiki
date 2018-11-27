@@ -45,14 +45,14 @@ pip install django-mailman3==1.1.0
 pip install whoosh==2.7.4
 pip install psycopg2-binary==2.7.5
 sudo apt-get install ruby-sass
-cd .. #you are now in the mailman-suite directory
+cd ..
 ```
 
 6. Edit the following in `sudo vim mailman_suite/settings.py`:
 ```
 ALLOWED_HOSTS = ['localhost',
      'email.graphspace.org',   #The URL of mailman_suite django project
-     '18.188.234.43',   #The actual public ip address of mailman_suite django project
+     '18.188.234.43'] #The actual public ip address of mailman_suite django project
 
 # uncomment hyperkitty and postorius to enable them
 INSTALLED_APPS = (
