@@ -99,7 +99,7 @@ django-admin compress --pythonpath mailman_suite --settings settings
 8. Install and setup mailman-hyperkitty:
 ```
 cd mailman-hyperkitty
-../venv-3.5/bin/python setup.py develop
+../venv-3.4/bin/python setup.py develop
 sudo apt-get install redis-server
 ```
 Edit following in `sudo vim mailman-hyperkitty.cfg`:
