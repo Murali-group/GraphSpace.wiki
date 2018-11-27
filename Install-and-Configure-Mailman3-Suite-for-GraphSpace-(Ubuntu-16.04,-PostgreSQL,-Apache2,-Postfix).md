@@ -1,4 +1,4 @@
-Requirements: Python v2.7, Python v3.4+ (This document used Python v3.4), Apache2, [Postfix](https://help.ubuntu.com/lts/serverguide/postfix.html.en).
+Requirements: Python v2.7, Python v3.5+ (This document used Python v3.5), Apache2, [Postfix](https://help.ubuntu.com/lts/serverguide/postfix.html.en).
 
 1. Get all of the necessary source code:
 ```
@@ -13,15 +13,15 @@ git clone https://gitlab.com/mailman/mailman-hyperkitty.git
 3. Make virtual environments:
 ```
 virtualenv -p python2 venv-2.7
-virtualenv -p python3 venv-3.4
+virtualenv -p python3.5 venv-3.5
 ```
 
 4. Install and configure mailman core: 
 ```
 source venv-2.7/bin/activate
 cd mailman
-../venv-3.4/bin/python setup.py develop
-sudo vim var/etc/mailman.cfg   #the path of mailman.cfg can be found from the output of command `../venv-3.4/bin/mailman info`
+../venv-3.5/bin/python setup.py develop
+sudo vim var/etc/mailman.cfg   #the path of mailman.cfg can be found from the output of command `../venv-3.5/bin/mailman info`
 ```
 Add following to mailman.cfg:   
 ```
@@ -32,18 +32,20 @@ url: postgres://<database user name>:<password>@localhost/<database name>
 
 5. Install all dependencies for Mailman3-suite:
 ```
-cd .. #you are now in the mailman-suite directory
-../venv-3.4/bin/pip install psycopg2-binary
+../venv-3.5/bin/pip install psycopg2-binary==2.7.5
+pip install --update pip
+pip install -U setuptools
 pip install django==1.10
 pip install django-haystack==2.5.1  
 pip install django-allauth==0.32.0    
-pip install postorius  
-pip install hyperkitty
-pip install mailmanclient
-pip install django-mailman3
-pip install whoosh
-pip install psycopg2-binary
+pip install postorius==1.1.2
+pip install hyperkitty==1.1.4
+pip install mailmanclient==3.1.1
+pip install django-mailman3==1.1.0
+pip install whoosh==2.7.4
+pip install psycopg2-binary==2.7.5
 sudo apt-get install ruby-sass
+cd .. #you are now in the mailman-suite directory
 ```
 
 6. Edit the following in `sudo vim mailman_suite/settings.py`:
@@ -99,7 +101,7 @@ django-admin compress --pythonpath mailman_suite --settings settings
 8. Install and setup mailman-hyperkitty:
 ```
 cd mailman-hyperkitty
-../venv-3.4/bin/python setup.py develop
+../venv-3.5/bin/python setup.py develop
 sudo apt-get install redis-server
 ```
 Edit following in `sudo vim mailman-hyperkitty.cfg`:
@@ -121,7 +123,7 @@ configuration: <absolute path to mailman-hyperkitty.cfg>
 10 Start mailman core
 ```
 cd mailman
-../venv-3.4/bin/mailman start
+../venv-3.5/bin/mailman start
 cd .. 
 ```
 Now you can deactivate virtual environments and return to root. 
