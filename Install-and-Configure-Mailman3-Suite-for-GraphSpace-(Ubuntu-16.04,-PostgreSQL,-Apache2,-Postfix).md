@@ -175,7 +175,7 @@ sudo service postfix restart
 12. Create file `mailman-suite.conf` in `/etc/apache2/sites-enabled`, and add the following lines to it:
 ```
 <VirtualHost *:80>
-ServerName email.graphspace.org   #The URL of mailman_suite django project
+ServerAlias email.graphspace.org   #The URL of mailman_suite django project
 
  # please replace all below /home/ubuntu/mailman-suite with your path to mailman-suite.
  WSGIDaemonProcess  mailman-suite python-path=/home/ubuntu/mailman-suite:/home/ubuntu/mailman-suite/venv-2.7/lib/python2.7/site-packages
