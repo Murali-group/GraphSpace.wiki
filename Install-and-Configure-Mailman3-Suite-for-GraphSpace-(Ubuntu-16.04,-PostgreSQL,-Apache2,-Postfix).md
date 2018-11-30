@@ -130,9 +130,9 @@ Now you can deactivate virtual environments and return to root.
 
 11. Confirue Postfix
 
-Edit following in `/etc/postfix/main.cf`
+Edit following in `/etc/postfix/main.cf`, `graphspace.org` in this file is your mail host.
 ```
-myhostname = graphspace.org  #The mail host
+myhostname = graphspace.org
 alias_maps = hash:/etc/aliases
 alias_database = hash:/etc/aliases
 myorigin = /etc/mailname
@@ -149,10 +149,10 @@ virtual_alias_maps = hash:/etc/postfix/virtual
 unknown_local_recipient_reject_code = 550
 owner_request_special = no
 transport_maps =
-    hash:/home/ubuntu/mailman-suite/mailman/var/data/postfix_lmtp   #The absolute to postfix_lmtp
+    hash:/home/ubuntu/mailman-suite/mailman/var/data/postfix_lmtp   
 local_recipient_maps =
-    hash:/home/ubuntu/mailman-suite/mailman/var/data/postfix_lmtp   #The absolute to postfix_lmtp
-relay_domains = graphspace.org   #The mail host
+    hash:/home/ubuntu/mailman-suite/mailman/var/data/postfix_lmtp   
+relay_domains = graphspace.org
 ```
 Add aliases of email list to `/etc/aliases`. For example, we create the email list `graphspace-users@graphspace.org`. We need to add following to `/etc/aliases`:
  ```
