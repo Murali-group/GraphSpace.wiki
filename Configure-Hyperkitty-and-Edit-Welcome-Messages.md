@@ -12,7 +12,7 @@
   * Comment `url(r'^admin/', include(admin.site.urls)),` in `mailman-suite/mailman_suite/urls.py`
 
 
-5. Edit Welcome Messages of mail lists 
+5. Edit welcome messages of mail lists 
   * Welcome message of graphspace-announcements@graphspace.org. Add the following message to `/mailman-suite/mailman/var/templates/lists/graphspace-announcements.graphspace.org/en/list:user:notice:welcome.txt`
   ```
    Welcome to the "$display_name" mailing list!
