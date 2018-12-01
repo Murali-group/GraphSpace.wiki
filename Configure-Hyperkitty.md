@@ -1,15 +1,16 @@
 1. Change site name on Hyperkitty from `Example.Com` to `Graphspace.Org`
   * Add site `graphspace.org` on the admin page of mailman. Example: http://email.graphspace.org/admin/sites/site/add/
   * Change `SITE_ID` to 2 in `mailman-suite/mailman_suite/settings.py` 
-  * restart apache2: `sudo service apache2 restart`
 
-2. Make `sign in` and `sign up` button of Hyperkitty unvisible:
-
+2. Hide `Manage lists`, `Sign in` and `Sign up` buttons of Hyperkitty
+  * Comment the corresponding codes of `Manage lists`, `Sign in` and `Sign up` in `mailman-suite/venv-2.7/lib/python2.7/site-packages/hyperkitty/templates/hyperkitty/base.html`
 
 3. Change time zone of Archives to Virginia time zone
   * Change `TIME_ZONE` to `US/Eastern` in `mailman-suite/mailman_suite/settings.py`
 
-4. Hide Admin site of mailman uinvisible 
+4. Hide Admin site of mailman
+  * Comment `url(r'^admin/', include(admin.site.urls)),` in `mailman-suite/mailman_suite/urls.py`
+
 
 5. Edit Welcome Messages of mail lists 
   * Welcome message of graphspace-announcements@graphspace.org. Add the following message to `/mailman-suite/mailman/var/templates/lists/graphspace-announcements.graphspace.org/en/list:user:notice:welcome.txt`
