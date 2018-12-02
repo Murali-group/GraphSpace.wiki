@@ -121,7 +121,7 @@ All Let’s Encrypt certificates are only good for 90 days, so it’s best to co
 
 3. Add the following line to run the renewal each weekend(at 2.30am, respectively):
 
-   `30 2 * * Sun /home/ec2-user/certbot-auto renew`
+   30 2 * * Sun /home/ubuntu/certbot/certbot-auto renew`
 
 
 Reference: https://medium.com/@mohan08p/install-and-renew-lets-encrypt-ssl-on-amazon-ami-6d3e0a61693
