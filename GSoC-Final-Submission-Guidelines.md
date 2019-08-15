@@ -30,7 +30,7 @@ Students are advised to use one of the following options for final submission of
 
 * Link to a tarball/zipfile containing the entire project's source code or your working directory.
 * Link to the top of the project's primary source repository.
-        I.e. Do not submit the link to GraphSpace: http://graphspace.org/
+        I.e. Do not submit the link to GraphSpace: https://github.com/Murali-group/GraphSpace
 * Link to your clone of the project's source repository.
         This makes it hard to see what your changes are because your work is mixed with others.
 * Link to your GSoC project page.
