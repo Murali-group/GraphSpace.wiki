@@ -1,3 +1,11 @@
+### Requirements of a Good Report
+
+* Report is available on a publicly available and a stable location.
+* Code should be well documented.
+* Make sure the project has good user documentation.
+* If changes were requested in any of the Pull-Requests, then make sure to resolve the change request.
+
+
 Students are advised to use one of the following options for final submission of report.
 
 ### Link to a single Pull-Request in GitHub
@@ -17,9 +25,13 @@ Students are advised to use one of the following options for final submission of
 * [Optional] - Link to live project.
 * [Optional] - Challenging parts of the project and how you tackled it.
 
-### Requirements of a Good Report
 
-* Report is available on a publicly available and a stable location.
-* Code should be well documented.
-* Make sure the project has good user documentation.
-* If changes were requested in any of the Pull-Requests, then make sure to resolve the change request.
+### Dont's
+
+    * Link to a tarball/zipfile containing the entire project's source code or your working directory.
+    * Link to the top of the project's primary source repository.
+        I.e. Do not submit the link to GraphSpace: http://graphspace.org/
+    Link to your clone of the project's source repository.
+        This makes it hard to see what your changes are because your work is mixed with others.
+    Link to your GSoC project page.
+        We already know what that is. (i.e. https://summerofcode.withgoogle.com/projects/#1234567890)
