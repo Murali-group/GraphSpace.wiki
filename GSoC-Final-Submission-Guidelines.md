@@ -28,10 +28,10 @@ Students are advised to use one of the following options for final submission of
 
 ### Dont's
 
-    * Link to a tarball/zipfile containing the entire project's source code or your working directory.
-    * Link to the top of the project's primary source repository.
+* Link to a tarball/zipfile containing the entire project's source code or your working directory.
+* Link to the top of the project's primary source repository.
         I.e. Do not submit the link to GraphSpace: http://graphspace.org/
-    Link to your clone of the project's source repository.
+* Link to your clone of the project's source repository.
         This makes it hard to see what your changes are because your work is mixed with others.
-    Link to your GSoC project page.
+* Link to your GSoC project page.
         We already know what that is. (i.e. https://summerofcode.withgoogle.com/projects/#1234567890)
