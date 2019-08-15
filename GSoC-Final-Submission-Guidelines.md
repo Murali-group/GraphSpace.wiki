@@ -1,6 +1,6 @@
 ### Requirements of a Good Report
 
-* Report is available on a publicly available and a stable location.
+* Report is available on a public and a stable location.
 * Code should be well documented.
 * Make sure the project has good user documentation.
 * If changes were requested in any of the Pull-Requests, then make sure to resolve the change request.
