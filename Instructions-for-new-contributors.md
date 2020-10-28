@@ -33,3 +33,13 @@ All non-technical messages should be communicated via email. Make sure you CC th
 ### 6. Fix an issue.
 
 We have a list of issues labeled with [good first issue](https://github.com/Murali-group/GraphSpace/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to help potential first-time contributors. Incase you like to fix an issue, you can comment on the given issue and let us know. You are welcome to fix other issues as well. 
+
+### 7. Additional information
+
+You should also be familiar with other open source projects related to GraphSpace:
+* graphspace-python
+  * Link: https://github.com/adbharadwaj/graphspace-python
+  * Python API client library for GraphSpace's REST APIs.
+* CyGraphSpace
+  * Link: https://github.com/Murali-group/CyGraphSpace 
+  * An extension which allows Cytoscape users to share their networks online by uploading them to GraphSpace.
