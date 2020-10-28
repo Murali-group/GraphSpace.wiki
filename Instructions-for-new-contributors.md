@@ -4,7 +4,7 @@ Here are few instructions which will help you get started with GraphSpace and st
 
 ### 1. Start using GraphSpace
 
-Create an account on GraphSpace and start using it. You can refer to [GraphSpace Manual](http://manual.graphspace.org/en/latest/) to learn how to use GraphSpace.
+Create an account on [GraphSpace](http://graphspace.org/) and start using it. You can refer to [GraphSpace Manual](http://manual.graphspace.org/en/latest/) to learn how to use GraphSpace.
 
 ### 2. Setup the editor
 
