@@ -1,4 +1,5 @@
 1. [Home](.)
+    1. [Instructions for new contributors](Instructions-for-new-contributors)
 2. [Installation Instructions](Installation-Instructions)
     1. [Running GraphSpace Locally](Running-GraphSpace-Locally)
     2. [Running GraphSpace on Apache](Running-GraphSpace-on-Apache)
