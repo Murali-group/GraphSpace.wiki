@@ -17,6 +17,7 @@ In order to run GraphSpace, please install PostgreSQL and both the Python runtim
         }
     }
    ```
-6. Install graphspace: `sh install.sh`
-7. Finally, start the GraphSpace server: `python manage.py runserver --settings=graphspace.settings.local`
-8. Visit `http://localhost:8080` and enjoy using GraphSpace!
+6. Change the directory to GraphSpace again: `cd GraphSpace`
+7. Install graphspace: `sh install.sh`
+8. Finally, start the GraphSpace server: `python manage.py runserver --settings=graphspace.settings.local`
+9. Visit `http://localhost:8080` and enjoy using GraphSpace!
