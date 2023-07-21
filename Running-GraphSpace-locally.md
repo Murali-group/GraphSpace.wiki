@@ -7,15 +7,15 @@ In order to run GraphSpace, please install PostgreSQL and both the Python runtim
 5. In `/graphspace/settings/local.py` file, change the postgres user credentials:
    ```
    DATABASES = {
-        'default': {
-            'ENGINE': 'django.db.backends.postgresql_psycopg2',
-            'NAME': <database name>,
-            'USER': <user name>,
-            'PASSWORD': <password (if any)>,
-            'HOST': 'localhost',
-            'PORT': '5432'
-        }
-    }
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME':  os.environ.get('POSTGRES_DB', '<database name >'),
+        'USER':  os.environ.get('POSTGRES_USER', '<user name>'),
+        'PASSWORD': os.environ.get('POSTGRES_PASSWORD', '<password (if any)>'),
+        'HOST': os.environ.get('POSTGRES_HOST', 'localhost'),
+        'PORT': '5432'
+     }
+   }
    ```
 6. Install graphspace: `sh install.sh`
 7. Finally, start the GraphSpace server: `python manage.py runserver --settings=graphspace.settings.local`
