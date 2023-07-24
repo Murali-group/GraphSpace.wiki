@@ -1,6 +1,7 @@
 In order to run graphspace locally using docker you need to install docker & docker-compose in your local machine. before running the docker-compose file make sure you have a docker version >= 20.10.21 & docker-compose version >= 1.25.0. The following instructions should apply to computers running a version of the Linux or OS X operating systems. 
 
 1. Download the GraphSpace code by running git clone https://github.com/Murali-group/GraphSpace.git or by downloading the latest release: https://github.com/Murali-group/GraphSpace/releases.
+`git clone https://github.com/Murali-group/GraphSpace.git`
 2. Visit the GraphSpace directory: `cd GraphSpace`
 3. Now run the command: `docker-compose -f docker-compose.yaml up --build ` (before running this command make sure you don't have any local  docker container running with postgres on same port as `5432`)
 4. Once the docker-compose succesfully builds all the images open your browser and visit `0.0.0.0:8000`
