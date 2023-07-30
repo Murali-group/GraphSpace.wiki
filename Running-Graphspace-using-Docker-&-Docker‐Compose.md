@@ -30,4 +30,6 @@ CREATE EXTENSION IF NOT EXISTS "btree_gin";
 ```
 5. Now up the elasticsearch container using following command: `docker run -d --name elasticsearch -p 9200:9200 --network graphspace_network docker.elastic.co/elasticsearch/elasticsearch:7.5.2`
 
-6. At last we are ready to run our Graphspace container: `docker run -d --name graphspace_container --network graphspace_network graphspace`
+6. At last we are ready to run our Graphspace container: `docker run -d --name graphspace_container -p 8000:8000 --network graphspace_network graphspace`
+
+7. Now just open your browser and visit: `http://0.0.0.0:8000`  
