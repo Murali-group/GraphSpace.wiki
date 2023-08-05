@@ -3,7 +3,7 @@ In order to run graphspace locally using docker you need to install docker & doc
 1. Download the GraphSpace code by running git clone https://github.com/Murali-group/GraphSpace.git or by downloading the latest release: https://github.com/Murali-group/GraphSpace/releases.
 `git clone https://github.com/Murali-group/GraphSpace.git`
 2. Visit the GraphSpace directory: `cd GraphSpace`
-3. Now run the command: `docker-compose -f docker-compose.yaml up --build ` (before running this command make sure you don't have any local  docker container running with postgres on same port as `5432`)
+3. Now run the command: `docker-compose -f docker-compose.yaml up --build ` (before running this command make sure you don't have any local or docker container running with postgres on same port as `5432`)
 4. Once the docker-compose succesfully builds all the images open your browser and visit `0.0.0.0:8000`
 
 
@@ -15,7 +15,9 @@ In case if the user, developer wants to run the graphspace image using Docker lo
 docker pull postgres:9.6
 docker pull docker.elastic.co/elasticsearch/elasticsearch:7.5.2
 
-docker build -t graphspace .   
+docker build -t graphspace .  (if you are working as a developer and want to reflect same changes in your docker image) 
+OR
+docker pull maheshkasbe/graphspace:latest 
 ```
 3. Now run the postgres image with environment variables as shown here: 
 ```
