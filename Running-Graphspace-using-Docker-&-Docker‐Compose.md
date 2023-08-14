@@ -1,4 +1,4 @@
-# Running Graphspace locally using docker-compose 
+## Running Graphspace locally using docker-compose 
 
 In order to run graphspace locally using docker you need to install docker & docker-compose in your local machine. before running the docker-compose file make sure you have a docker version >= 20.10.21 & docker-compose version >= 1.25.0. The following instructions should apply to computers running a version of the Linux or OS X operating systems. 
 
@@ -11,7 +11,7 @@ In order to run graphspace locally using docker you need to install docker & doc
 
 4. Once the docker-compose succesfully builds all the images open your browser and visit `0.0.0.0:8000`
 
-# Running Graphspace with Docker Containers.
+## Running Graphspace with Docker Containers.
 
 In case if the user, developer wants to run the graphspace image using Docker locally (for testing purposes) without using docker-compose file make sure to follow the below commands and instructions to create and run the docker image! 
 
@@ -43,7 +43,7 @@ CREATE EXTENSION IF NOT EXISTS "btree_gin";
 
 7. Now just open your browser and visit: `http://0.0.0.0:8000`
 
-# Running Graphspace on Production  
+## Running Graphspace on Production  
 
 In case if you want to test the production file then make sure you have following things configured 
 
