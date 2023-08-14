@@ -43,11 +43,11 @@ CREATE EXTENSION IF NOT EXISTS "btree_gin";
 
 7. Now just open your browser and visit: `http://0.0.0.0:8000`
 
-## Running Graphspace on Production  
+## Running Graphspace on Production (with production.py file) 
 
 In case if you want to test the production file then make sure you have following things configured 
 
-1. The docker-compose.prod.yaml file is responsible to run the graphspace on production and this file points to env file secrets.env for all the secrets and configurations (secrets.env file need to be changed or reconfigured with your values)
+1. The docker-compose.prod.yaml file is responsible to run the graphspace on production and this file points to env file secrets.env for all the secrets and configurations (`secrets.env` file need to be changed or reconfigured with your values)
 
 2. Now once we have our secrets configured inside secrets.env file we are ready to launch graphspace on production
 
