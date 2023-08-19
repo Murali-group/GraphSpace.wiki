@@ -1,0 +1,1 @@
+Here are the list of projects proposed for Google Summer of Code 2023.
