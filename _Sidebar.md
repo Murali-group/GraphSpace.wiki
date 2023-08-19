@@ -19,4 +19,5 @@
         - [Comment system](gsoc-comments)
         - [Graph Compare](gsoc-compare)
         - [Machine readable legend](gsoc-legend-interface)
-    7. [Final Submission Guidelines](https://github.com/Murali-group/GraphSpace/wiki/GSoC-Final-Submission-Guidelines)
+    7. [2023 Projects](2023-gsoc-project) 
+    8. [Final Submission Guidelines](https://github.com/Murali-group/GraphSpace/wiki/GSoC-Final-Submission-Guidelines)
